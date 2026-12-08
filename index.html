@@ -186,6 +186,40 @@ footer .big{font-size:clamp(44px,15vw,200px);font-weight:900;line-height:.95;let
 #why,#how,#gagner,#tiktok,#avis,#faq,#contact,#tt,#bg,#mnav,.fg{display:none!important}
 #nv a:not(.v):not([href="#store"]){display:none}
 #hd img{filter:brightness(0) saturate(100%) invert(21%) sepia(94%) saturate(5300%) hue-rotate(352deg) brightness(92%)}
+
+/* loyalty card + repairs (21st "Stamp" + "Reward Card" patterns, vanilla, same tokens as the rest of the site) */
+.ly-fm{padding:20px;max-width:34rem}.ly-fm label{display:block;font-weight:800;font-size:14px}.ly-fm .vf{margin-top:8px}.ly-hw{color:var(--mu);font-size:14px;margin-top:12px}
+#ly-out{margin-top:24px}
+.ly-g{display:grid;gap:20px}@media(min-width:900px){.ly-g{grid-template-columns:1.15fr .85fr;align-items:start}}
+.ly-card{padding:22px;border-color:#dc262660;box-shadow:0 30px 60px -34px #dc262680;position:relative;overflow:hidden;background:radial-gradient(420px circle at 85% -10%,#dc26261f,transparent 60%),var(--cd)}
+.ly-card.full{box-shadow:0 0 0 4px #dc262626,0 30px 60px -30px #dc2626aa}
+.ly-top{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.ly-top img{width:82px;height:38px;object-fit:contain;filter:brightness(0) saturate(100%) invert(21%) sepia(94%) saturate(5300%) hue-rotate(352deg) brightness(92%)}
+.ly-top>div{flex:1;min-width:0}.ly-top small{display:block;color:var(--mu);font-weight:700;line-height:1.2}.ly-top b{display:block;font-size:20px;font-weight:900;line-height:1.2}
+.ly-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}@media(min-width:520px){.ly-grid{grid-template-columns:repeat(6,1fr);gap:10px}}
+.lyw{text-align:center}
+.lys{aspect-ratio:1;border:2px dashed var(--bd);border-radius:50%;display:grid;place-items:center;color:var(--mu);background:var(--mt)}
+.lys b{font-size:20px;font-weight:900;opacity:.55}.lys svg{width:100%;height:100%}
+.lys.gift{border-color:#dc262660;color:var(--red)}.lys.gift svg{width:46%;height:46%}
+.lys.on{border:2px solid #dc262633;background:#dc262610;color:var(--red)}
+.lys.on svg{transform:rotate(var(--r,0deg));animation:lyst .65s var(--e) both;animation-delay:var(--d,0s)}
+@keyframes lyst{from{opacity:0;transform:scale(1.9) rotate(calc(var(--r,0deg) - 28deg))}60%{opacity:1}to{opacity:1;transform:scale(1) rotate(var(--r,0deg))}}
+.lyd{display:block;min-height:16px;margin-top:4px;font-size:11px;font-weight:700;color:var(--mu);font-variant-numeric:tabular-nums}
+.ly-bar{height:8px;margin-top:18px;border-radius:99px;background:var(--mt);border:1px solid var(--bd);overflow:hidden}
+.ly-bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--red),#f97316);transition:width 1s var(--e)}
+.ly-cap{margin-top:10px;font-weight:800}.ly-u{margin-top:4px;color:var(--mu);font-size:13px;font-weight:700}.ly-sn{color:var(--mu);font-size:12px;font-weight:700;letter-spacing:.06em;margin-top:2px}
+.ly-rw{margin-top:16px;padding:22px;border-radius:var(--r);background:linear-gradient(135deg,#dc2626,#991b1b);color:#fff;display:grid;gap:14px;position:relative;overflow:hidden}
+.ly-rw:before{content:'';position:absolute;width:220px;height:220px;border-radius:50%;background:#fff;opacity:.08;inset-block-start:-90px;inset-inline-end:-60px}
+.ly-rw>*{position:relative}.ly-rw b{display:block;font-size:24px;font-weight:900;line-height:1.2}.ly-rw p{margin-top:4px;opacity:.92}
+.ly-rw .ibx{margin:0;background:#ffffff33;color:#fff}
+.ly-rw .btn{justify-self:start;background:#fff;color:#111}.ly-rw .btn:hover{background:#111;color:#fff}.ly-rw .btn:disabled{opacity:.85;transform:none;cursor:default}
+.ly-rc{padding:22px}.ly-rc h3{display:flex;align-items:center;gap:8px;font-size:20px;font-weight:900}.ly-rc h3 svg{color:var(--red)}
+.ly-tl{list-style:none;margin:16px 0 18px;padding:0}
+.ly-tl li{display:flex;gap:14px;padding-bottom:18px;position:relative}
+.ly-tl li:before{content:'';position:absolute;inset-inline-start:6px;inset-block:18px 0;width:2px;background:var(--bd)}.ly-tl li:last-child:before{display:none}
+.ly-tl .d{flex:none;width:14px;height:14px;margin-top:6px;border-radius:50%;background:var(--cd);border:3px solid var(--red)}.ly-tl .d.ok{background:var(--red)}
+.ly-tl li>div{flex:1;min-width:0}.ly-r1{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}.ly-r1 b{font-variant-numeric:tabular-nums}
+.ly-tl p{margin-top:4px;color:var(--mu);overflow-wrap:anywhere}.ly-no{margin:14px 0 18px;color:var(--mu)}
 #pf{grid-template-columns:repeat(2,1fr);max-width:760px;margin-inline:auto}
 #stamps .card{grid-template-columns:minmax(0,1fr);padding:clamp(28px,5vw,56px);text-align:center;display:grid;gap:14px;justify-items:center;border-color:#dc262660}#stamps p{color:var(--mu);font-size:18px;max-width:36rem}.stg{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:18px 10px;width:100%;max-width:760px;margin:8px 0 6px;align-items:center;justify-items:center}.stp{width:min(100%,170px);transform:rotate(var(--r,0deg));opacity:.92;filter:url(#stink)}.stp svg{display:block;width:100%;height:auto}@media(max-width:600px){.stg .stp:last-child:nth-child(odd){grid-column:1/-1}}[data-th=dark] .stp{filter:url(#stink) brightness(1.7) saturate(1.2)}#soon .card{padding:clamp(28px,5vw,56px);text-align:center;display:grid;gap:14px;justify-items:center;border-color:#dc262660;background:linear-gradient(135deg,#dc262612,transparent)}
 #soon p{color:var(--mu);font-size:18px;max-width:34rem}
@@ -454,6 +488,40 @@ body.cfl{position:fixed;left:0;right:0;width:100%;overflow:hidden}
 .xsp .cl i{width:12px;height:12px;border-radius:50%;border:1px solid #0003}
 @keyframes xin{from{opacity:0;transform:translateY(8px)}}
 @media(prefers-reduced-motion:reduce){.xstp,.xdemo,.xvs,.pkc.vip::after,.xsp .it,.pc .bdg.r{animation:none!important}}
+/* ===== packs: layout toggle, phone-friendly 3-up, VIP card effect, Ra7a "rarely taken" ===== */
+.lay{display:flex;gap:6px;margin-top:12px;justify-content:flex-end}
+.lay button{min-height:34px;padding:0 14px;border-radius:10px;border:1px solid var(--bd);background:var(--cd);color:var(--mu);font:800 13px inherit;cursor:pointer}
+.lay button.on{background:#dc2626;border-color:#dc2626;color:#fff}
+.pk.lay-h{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:stretch}
+.pk.lay-h .pkc{padding:10px 8px}
+.pk.lay-h .pkc .hdr{flex-direction:column;align-items:flex-start;gap:2px}
+.pk.lay-h .pkc .n{font-size:14px}.pk.lay-h .pkc .pr{font-size:16px}
+.pk.lay-h .pkc ul{font-size:11.5px;gap:3px}.pk.lay-h .pkc li{gap:5px}.pk.lay-h .pkc li svg{width:12px;height:12px}
+.pk.lay-h .pkc .gf{font-size:11px}
+.pk.lay-h .xvs{font-size:10px;padding:2px 8px;letter-spacing:.04em}
+@media(max-width:640px){
+ .pk.lay-h{gap:5px}.pk.lay-h .pkc{padding:8px 6px;border-width:1.5px;border-radius:12px}
+ .pk.lay-h .pkc .n{font-size:12.5px}.pk.lay-h .pkc .pr{font-size:13.5px}
+ .pk.lay-h .pkc ul{font-size:10.5px}.pk.lay-h .pkc .xmost,.pk.lay-h .pkc .xfew{font-size:10px;padding:4px 6px}
+ .pk.lay-v .pkc{padding:12px}.pk.lay-v .pkc ul{font-size:12.5px;gap:3px}
+}
+.pkc .xfew{display:flex;gap:6px;align-items:center;margin-top:8px;padding:5px 10px;border-radius:10px;font-size:12px;font-weight:800;color:#7c2d12;background:#ffedd5;border:1px dashed #fb923c}
+.pkc.ra{border-style:dashed}
+.pkc .xmost{display:flex;gap:6px;align-items:center;margin-top:8px;padding:5px 10px;border-radius:10px;font-size:12px;font-weight:900;color:#3b2a00;background:linear-gradient(90deg,#fde68a,#f59e0b)}
+.pkc.vip{--rx:0deg;--ry:0deg;transform:perspective(900px) rotateX(var(--rx)) rotateY(var(--ry));transition:transform .18s ease-out,border-color .2s,background-color .2s,box-shadow .25s;will-change:transform;box-shadow:0 10px 30px -18px #f59e0b}
+.pkc.vip:hover{box-shadow:0 22px 44px -20px #f59e0b}
+.pkc.vip .xvs{animation:vipfloat 2.6s ease-in-out infinite}
+@keyframes vipfloat{50%{transform:translateY(-2px)}}
+/* psychology colours: VIP gold = premium, Standard blue = trust/best value, Normal grey-orange = basic */
+.pkc.std{border-color:#3b82f6;background:linear-gradient(135deg,#3b82f61a,#60a5fa0d)}
+.pkc.std.sel{background:linear-gradient(135deg,#3b82f633,#60a5fa1f);box-shadow:0 0 0 3px #3b82f633,0 18px 40px -22px #3b82f6}
+.pkc.std .pr{color:#2563eb}.pkc.std .n{color:#1d4ed8}
+.pkc.ra{border-color:#94a3b8;background:linear-gradient(135deg,#94a3b81a,#64748b0d)}
+.pkc.ra.sel{box-shadow:0 0 0 3px #94a3b833;border-color:#f97316}
+.pkc.ra .pr{color:#64748b}
+
+@media(prefers-reduced-motion:reduce){.pkc.vip{transform:none!important}.pkc.vip .xvs{animation:none}}
+
 
 /* ===== v3: photos always fully visible + brand logos ===== */
 .pc .ph{position:relative;padding:0;background:radial-gradient(120% 90% at 50% 0%,color-mix(in srgb,var(--red) 12%,var(--mt)),var(--mt));overflow:hidden;border-radius:0}
@@ -670,6 +738,14 @@ body.xo .blob,body.xo .mq{display:none}
 .btn.gw{background:#16a34a}.btn.gw:hover{background:#15803d;box-shadow:0 10px 24px -8px #16a34a80}
 .oqok{text-align:center;display:grid;gap:12px;padding:12px 0}.oqok .big{font-size:46px;line-height:1}.oqok b{font-size:20px}.oqok .ref{font-weight:900;letter-spacing:.06em;direction:ltr}
 .cow{display:grid;gap:6px;margin-top:8px}
+.hst{display:flex;flex-wrap:nowrap;align-items:center;gap:8px;margin-top:20px}
+.hst .stp{flex:none;width:clamp(50px,14vw,78px);color:var(--ink);opacity:.95;animation:hstin .7s var(--e) both;animation-delay:calc(.5s + var(--i,0)*.13s)}
+.hst .stp:nth-child(odd){color:var(--red)}
+@keyframes hstin{from{opacity:0;transform:scale(1.9) rotate(calc(var(--r,0deg) - 25deg))}to{opacity:.95;transform:rotate(var(--r,0deg))}}
+@media(prefers-reduced-motion:reduce){.hst .stp{animation:none}}
+.ly-bl{margin-top:10px;padding:12px;border:1px solid var(--bd);border-radius:14px;background:var(--mt)}.ly-bh{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}
+.ly-it{display:flex;justify-content:space-between;gap:10px;padding:5px 0;color:var(--mu)}.ly-it b{color:var(--ink);white-space:nowrap}
+.ly-tt{display:flex;justify-content:space-between;margin-top:4px;padding-top:8px;border-top:1px dashed var(--bd);font-weight:900;font-size:16px}.ly-tt b{color:var(--red)}
 </style>
 <script src="data.js" defer></script>
 </head>
@@ -714,7 +790,7 @@ body.xo .blob,body.xo .mq{display:none}
 <div id="ann" class="hide"></div>
 <header id="hd"><div class="w">
   <a href="#top" aria-label="MS Scooter"><img src="logo.webp" width="82" height="38" alt="MS Scooter"></a>
-  <nav id="nv" aria-label="Main"><a href="#store" data-i="n2"></a><a class="nav-sold hide" href="#sold" data-i="n9"></a><a href="#why" data-i="n3"></a><a href="#how" data-i="n4"></a><a class="nav-parts hide" href="#parts" data-i="n8"></a><a href="#battery" data-i="n10"></a><a class="v" href="#tools" data-i="no"></a><a href="#faq" data-i="n6"></a><a href="#contact" data-i="n7"></a></nav>
+  <nav id="nv" aria-label="Main"><a href="#store" data-i="n2"></a><a href="#why" data-i="n3"></a><a href="#how" data-i="n4"></a><a class="nav-parts hide" href="#parts" data-i="n8"></a><a href="tools.html#battery" data-i="n10"></a><a class="v" href="tools.html" data-i="no"></a><a class="v" href="#fidelite" data-i="nfd"></a><a href="#faq" data-i="n6"></a><a href="#contact" data-i="n7"></a></nav>
   <span class="sp"></span>
   <div class="seg" id="lang" dir="ltr"><button type="button" data-l="ar">AR</button><button type="button" data-l="fr">FR</button><button type="button" data-l="en">EN</button></div>
   <button id="th" type="button" class="ib" aria-label="Theme"><svg><use href="#i-sun"/></svg></button>
@@ -722,7 +798,7 @@ body.xo .blob,body.xo .mq{display:none}
   <button id="cbtn" type="button" class="ib" aria-label="Cart"><svg><use href="#i-bag"/></svg><span id="cb" class="hide">0</span></button>
   <button id="bg" type="button" class="ib" aria-label="Menu" aria-expanded="false"><svg><use href="#i-menu"/></svg></button>
 </div></header>
-<nav id="mnav" aria-label="Mobile"><a href="#store" data-i="n2"></a><a class="nav-sold hide" href="#sold" data-i="n9"></a><a href="#how" data-i="n4"></a><a class="nav-parts hide" href="#parts" data-i="n8"></a><a href="#battery" data-i="n10"></a><a href="#tools" data-i="no"></a><a href="#verify" data-i="n1"></a><a href="#faq" data-i="n6"></a><a href="#contact" data-i="n7"></a></nav>
+<nav id="mnav" aria-label="Mobile"><a href="#store" data-i="n2"></a><a href="#how" data-i="n4"></a><a class="nav-parts hide" href="#parts" data-i="n8"></a><a href="tools.html#battery" data-i="n10"></a><a href="tools.html" data-i="no"></a><a href="#fidelite" data-i="nfd"></a><a href="#verify" data-i="n1"></a><a href="#faq" data-i="n6"></a><a href="#contact" data-i="n7"></a></nav>
 
 <main id="main">
 <section id="top"><i class="blob a"></i><i class="blob b"></i><div class="w">
@@ -738,6 +814,7 @@ body.xo .blob,body.xo .mq{display:none}
       <button type="button" class="btn out blk" id="scb" style="margin-top:8px"><svg><use href="#i-cam"/></svg><span data-i="scn"></span></button>
     </div>
     <div class="tr"><span><svg><use href="#i-truck"/></svg><b data-i="b1"></b></span><span><svg><use href="#i-shield"/></svg><b data-i="b2"></b></span><span><svg><use href="#i-wrench"/></svg><b data-i="b3"></b></span></div>
+    <div class="hst" aria-label="MS Scooter"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="stink" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" result="d"/><feTurbulence type="fractalNoise" baseFrequency="0.05 0.9" numOctaves="2" seed="9" result="t"/><feColorMatrix in="t" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1.7 1.75" result="m"/><feComposite in="d" in2="m" operator="in"/></filter></svg><div class="stp" style="--i:0;--r:-8deg"><svg viewBox="0 0 200 200"><defs><path id="st1t" d="M 26,100 A 74,74 0 0 1 174,100"/><path id="st1b" d="M 14,100 A 86,86 0 0 0 186,100"/></defs><circle cx="100" cy="100" r="96" fill="none" stroke="currentColor" stroke-width="5"/><circle cx="100" cy="100" r="62" fill="none" stroke="currentColor" stroke-width="2.5"/><text font-size="15" font-weight="900" letter-spacing="2.4" fill="currentColor" text-anchor="middle"><textPath href="#st1t" startOffset="50%">MS SCOOTER · CHLEF</textPath></text><text font-size="14" font-weight="900" letter-spacing="2" fill="currentColor" text-anchor="middle" dy="3"><textPath href="#st1b" startOffset="50%">VERIFIED · موثّق</textPath></text><text x="100" y="104" font-size="40" font-weight="900" fill="currentColor" text-anchor="middle">✓</text><text x="100" y="128" font-size="17" font-weight="900" fill="currentColor" text-anchor="middle" letter-spacing="1">VERIFIED</text><text x="36" y="104" font-size="14" fill="currentColor" text-anchor="middle">★</text><text x="164" y="104" font-size="14" fill="currentColor" text-anchor="middle">★</text></svg></div><div class="stp" style="--i:1;--r:5deg"><svg viewBox="0 0 220 150"><rect x="6" y="6" width="208" height="138" rx="10" fill="none" stroke="currentColor" stroke-width="5"/><rect x="16" y="16" width="188" height="118" rx="6" fill="none" stroke="currentColor" stroke-width="2"/><text x="110" y="44" font-size="15" font-weight="900" letter-spacing="5" fill="currentColor" text-anchor="middle">SINCE</text><text x="110" y="98" font-size="58" font-weight="900" fill="currentColor" text-anchor="middle" letter-spacing="2">2024</text><text x="110" y="124" font-size="14" font-weight="900" fill="currentColor" text-anchor="middle">منذ 2024 في الميدان</text></svg></div><div class="stp" style="--i:2;--r:-4deg"><svg viewBox="0 0 220 150"><ellipse cx="110" cy="75" rx="104" ry="68" fill="none" stroke="currentColor" stroke-width="5"/><ellipse cx="110" cy="75" rx="90" ry="55" fill="none" stroke="currentColor" stroke-width="1.8"/><text x="110" y="52" font-size="12" font-weight="900" letter-spacing="3" fill="currentColor" text-anchor="middle">WE BRING YOU</text><text x="110" y="86" font-size="34" font-weight="900" letter-spacing="3" fill="currentColor" text-anchor="middle">THE BEST</text><text x="110" y="112" font-size="14" font-weight="900" fill="currentColor" text-anchor="middle">نجيبولك الأحسن</text></svg></div><div class="stp" style="--i:3;--r:7deg"><svg viewBox="0 0 200 200"><polygon points="100,6 158,22 194,70 194,130 158,178 100,194 42,178 6,130 6,70 42,22" fill="none" stroke="currentColor" stroke-width="5"/><polygon points="100,22 148,35 178,74 178,126 148,165 100,178 52,165 22,126 22,74 52,35" fill="none" stroke="currentColor" stroke-width="2"/><text x="100" y="62" font-size="13" font-weight="900" letter-spacing="3" fill="currentColor" text-anchor="middle">MS SCOOTER</text><text x="100" y="96" font-size="26" font-weight="900" fill="currentColor" text-anchor="middle">SPECIALIST</text><line x1="48" y1="108" x2="152" y2="108" stroke="currentColor" stroke-width="2"/><text x="100" y="132" font-size="14" font-weight="900" fill="currentColor" text-anchor="middle">مختصون في السكوتر</text><text x="100" y="156" font-size="12" font-weight="900" letter-spacing="2" fill="currentColor" text-anchor="middle">★ ★ ★</text></svg></div><div class="stp" style="--i:4;--r:-6deg"><svg viewBox="0 0 200 200"><defs><path id="st5t" d="M 26,100 A 74,74 0 0 1 174,100"/><path id="st5b" d="M 14,100 A 86,86 0 0 0 186,100"/></defs><circle cx="100" cy="100" r="96" fill="none" stroke="currentColor" stroke-width="5"/><circle cx="100" cy="100" r="62" fill="none" stroke="currentColor" stroke-width="2.5"/><text font-size="15" font-weight="900" letter-spacing="2.4" fill="currentColor" text-anchor="middle"><textPath href="#st5t" startOffset="50%">MS SCOOTER · ALGÉRIE</textPath></text><text font-size="14" font-weight="900" letter-spacing="2" fill="currentColor" text-anchor="middle" dy="3"><textPath href="#st5b" startOffset="50%">EXPERIENCE · 2024</textPath></text><text x="100" y="104" font-size="40" font-weight="900" fill="currentColor" text-anchor="middle">2024</text><text x="100" y="128" font-size="17" font-weight="900" fill="currentColor" text-anchor="middle" letter-spacing="1">الخبرة</text><text x="36" y="104" font-size="14" fill="currentColor" text-anchor="middle">★</text><text x="164" y="104" font-size="14" fill="currentColor" text-anchor="middle">★</text></svg></div><span hidden><a id="swa" href="#"></a><a id="z-ig" href="#"></a><a id="z-tt" href="#"></a></span></div>
   </div>
   <div class="hwrap"><div id="hc"></div>
     <span class="fch c1"><svg><use href="#i-truck"/></svg><span data-i="b1"></span></span>
@@ -756,11 +833,6 @@ body.xo .blob,body.xo .mq{display:none}
 <section id="brands" aria-label="Brands"><div class="mq" dir="ltr" id="mq"><img src="brand-niu.webp" alt="NIU" height="38"><img src="brand-scoozer.webp" alt="Scoozer" height="38"><img src="brand-eziride.webp" alt="EziRide" height="38"><img src="brand-aima.webp" alt="AIMA" height="38"></div></section>
 
 <div class="w hide" id="proof"><div id="pf"></div></div>
-<section id="sold" class="sec hide"><div class="w">
-  <div class="sh rv"><span class="eyebrow" data-i="ey6"></span><h2 data-i="sdh"></h2><p data-i="sdp"></p></div>
-  <div class="cf-root" id="plr" dir="ltr" tabindex="0" role="region" aria-roledescription="carousel"></div>
-</div></section>
-
 <section id="why" class="sec" style="background:var(--mt)"><div class="w">
   <div class="sh rv"><span class="eyebrow" data-i="ey2"></span><h2 data-i="wy"></h2></div><div class="bn" id="bn"></div>
 </div></section>
@@ -781,52 +853,6 @@ body.xo .blob,body.xo .mq{display:none}
   <div class="chips" id="pchips"></div>
   <div class="rg" id="pgrid"></div>
 </div></section>
-<section id="battery" class="sec" style="padding-top:0"><div class="w">
-  <div class="sh rv"><span class="eyebrow" data-i="ey7"></span><h2 data-i="bth"></h2><p data-i="btp"></p></div>
-  <div class="bat rv"><form class="card bf" id="bf" onsubmit="return false"></form><div class="card br" id="br" aria-live="polite"></div></div>
-</div></section>
-<section id="tools" class="sec" style="background:var(--mt)"><div class="w">
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-<symbol id="tl-bat" viewBox="0 0 24 24"><rect x="2" y="7" width="17" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M21 10v4M10 9l-2 3h3l-1 3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-<symbol id="tl-chg" viewBox="0 0 24 24"><rect x="5" y="9" width="10" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 9V5M12 9V5M15 13h3a2 2 0 012 2v3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
-<symbol id="tl-bolt" viewBox="0 0 24 24"><path d="M13 3L5 14h6l-1 7 8-11h-6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
-<symbol id="tl-clk" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
-<symbol id="tl-eco" viewBox="0 0 24 24"><path d="M5 19c0-8 5-14 15-14 0 10-6 15-14 15M5 19c3-5 6-7 10-9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-<symbol id="tl-nor" viewBox="0 0 24 24"><path d="M4 16a8 8 0 1116 0M12 16l4-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="16" r="1.3" fill="currentColor"/></symbol>
-<symbol id="tl-agr" viewBox="0 0 24 24"><path d="M12 3c1 4 5 5 5 10a5 5 0 01-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-9z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
-<symbol id="tl-usr" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5 20c0-4 3-6 7-6s7 2 7 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
-<symbol id="tl-ok" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 12.5l3 3 5-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-<symbol id="tl-sco" viewBox="0 0 24 24"><circle cx="6" cy="17" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="18" cy="17" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M6 17h5l3-8h-3M14 9l1 8M14 6h3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-</defs></svg>
-<div class="sh"><span class="eyebrow" id="tl-ey"></span><h2 id="tl-h"></h2><p id="tl-p"></p></div>
-<div class="card tl-fm ms-lookup">
-<div><label id="tl-l2" for="tl-sn"></label><div class="tl-sr"><input class="inp" id="tl-sn" dir="ltr" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="SN-…"><button type="button" class="btn" id="tl-go"></button></div></div>
-<div id="tl-st" role="status" aria-live="polite"></div>
-<div class="tl-ch" id="tl-mc"></div>
-<div class="tl-g">
-<div><label id="tl-l1" for="tl-nm"></label><input class="inp" id="tl-nm" autocomplete="name"></div>
-<div><label id="tl-l3" for="tl-mo"></label><input class="inp" id="tl-mo" list="tl-ml" autocomplete="off"><datalist id="tl-ml"><option>NIU Mimo Sport</option><option>NIU Mimo X</option><option>NIU Mimo One</option><option>NIU Jimi</option><option>NIU Venti 2</option><option>Scoozer X9</option><option>Scoozer X10</option><option>EziRide Sirox8</option><option>EziRide Seffar</option></datalist></div>
-<div><label id="tl-l4" for="tl-bv"></label><input class="inp" id="tl-bv" type="number" inputmode="decimal" value="72"></div>
-<div><label id="tl-l5" for="tl-ah"></label><input class="inp" id="tl-ah" type="number" inputmode="decimal" value="30"></div>
-<div><label id="tl-l6" for="tl-cv"></label><input class="inp" id="tl-cv" type="number" inputmode="decimal" value="84"></div>
-<div><label id="tl-l7" for="tl-ca"></label><input class="inp" id="tl-ca" type="number" inputmode="decimal" value="5"></div>
-<div><label id="tl-l8" for="tl-mw"></label><input class="inp" id="tl-mw" type="number" inputmode="decimal" value="1200"></div></div>
-<div><label id="tl-lb"></label><div class="tl-ch" id="tl-bo"></div></div><div><label id="tl-lp"></label><div class="tl-ch" id="tl-pw"></div></div></div>
-<div id="tl-out"></div>
-<div class="card tl-fm" style="margin-top:18px"><h3 id="tl-th" style="margin:0;font-size:20px"></h3>
-<div class="tl-g"><div><label id="tl-tf0" for="tl-tf"></label><div class="tl-sr"><input class="inp" id="tl-tf" autocomplete="off"><button type="button" class="btn out" id="tl-tm" aria-label="GPS">📍</button></div></div>
-<div><label id="tl-tt0" for="tl-tt"></label><input class="inp" id="tl-tt" autocomplete="off"></div>
-<div><label id="tl-tk0" for="tl-tk"></label><input class="inp" id="tl-tk" type="number" inputmode="decimal" step="0.1" min="0"></div>
-<div><label for="tl-tb"><span id="tl-tb0"></span> <b id="tl-tbv">80</b>%</label><input id="tl-tb" type="range" min="10" max="100" value="80" style="width:100%;accent-color:var(--red)"></div></div>
-<label style="display:flex;gap:8px;align-items:center;font-weight:700"><input type="checkbox" id="tl-tr" checked><span id="tl-tr0"></span></label>
-<div><button type="button" class="btn" id="tl-tgo"></button></div><div id="tl-tres" class="tl-tr" role="status" aria-live="polite"></div></div>
-<div class="card tl-fm tl-soon" id="tl-ic" style="margin-top:18px"><div class="tl-band">قريباً</div><h3 id="tl-ih" style="margin:0;font-size:20px"></h3><p id="tl-ihp" style="margin:0;color:var(--mu)"></p>
-<div class="tl-g"><div><label id="tl-ip0" for="tl-ip"></label><input class="inp" id="tl-ip" type="number" inputmode="numeric" min="0" step="1000"></div>
-<div><label id="tl-i10" for="tl-i1"></label><select class="inp" id="tl-i1"><option value="40">40%</option><option value="50" selected>50%</option><option value="60">60%</option><option value="70">70%</option></select></div>
-<div><label id="tl-im0" for="tl-im"></label><select class="inp" id="tl-im"><option value="1">1</option><option value="2" selected>2</option><option value="3">3</option></select></div></div>
-<div id="tl-ires" class="tl-tr"></div><div><a class="btn" id="tl-iwa" target="_blank" rel="noopener" href="#"></a></div><p class="tl-nt" id="tl-ino2"></p></div>
-<div class="tl-act"><button type="button" class="btn" id="tl-pr"></button></div><p class="tl-nt" id="tl-nt"></p>
-</div></section>
 <section id="gagner" class="sec" style="padding-top:0"><div class="w"><div class="card rv">
   <div><h2 data-i="rh"></h2><p data-i="rp"></p></div><a href="temoignage.html" class="btn lg" data-i="rc"></a>
 </div></div></section>
@@ -840,6 +866,11 @@ body.xo .blob,body.xo .mq{display:none}
 
 <section id="avis" class="sec hide" style="padding-top:0"><div class="w"><div class="sh rv"><h2 data-i="ts"></h2></div><div class="tg" id="tg"></div></div></section>
 
+<section id="fidelite" class="sec"><div class="w">
+  <div class="sh rv"><span class="eyebrow" id="ly-ey"></span><h2 id="ly-h"></h2><p id="ly-p"></p></div>
+  <div class="card ly-fm"><form class="vf-wrap" id="ly-f" autocomplete="off"><label for="ly-sn" id="ly-l"></label><div class="vf"><input class="inp" id="ly-sn" name="s" dir="ltr" required autocomplete="off" autocapitalize="characters" spellcheck="false"><button class="btn" type="submit" id="ly-go"></button></div></form><p class="ly-hw" id="ly-hw"></p></div>
+  <div id="ly-out" aria-live="polite"></div>
+</div></section>
 <section id="faq" class="sec" style="background:var(--mt)"><div class="w"><div class="faqw"><div class="sh rv"><span class="eyebrow" data-i="ey4"></span><h2 data-i="fq"></h2><p data-i="fqp"></p><a class="btn out" id="fwa" target="_blank" rel="noopener" href="#" style="margin-top:16px"><svg><use href="#i-wa"/></svg><span data-i="adv"></span></a></div><div class="fq" id="fqs"></div></div></div></section>
 
 <section id="contact" class="sec"><div class="w">
@@ -851,20 +882,13 @@ body.xo .blob,body.xo .mq{display:none}
     <div class="so"><a id="s-ig" class="btn out" target="_blank" rel="noopener" href="#"><svg><use href="#i-ig"/></svg>Instagram</a><a id="s-tt" class="btn out" target="_blank" rel="noopener" href="#"><svg><use href="#i-tt"/></svg>TikTok</a><a id="s-wa" class="btn out" target="_blank" rel="noopener" href="#"><svg><use href="#i-wa"/></svg>WhatsApp</a></div>
   </div><iframe id="map" title="Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
 </div></section>
-<section id="stamps" class="sec"><div class="w"><div class="card rv"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="stink" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" result="d"/><feTurbulence type="fractalNoise" baseFrequency="0.05 0.9" numOctaves="2" seed="9" result="t"/><feColorMatrix in="t" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1.7 1.75" result="m"/><feComposite in="d" in2="m" operator="in"/></filter></svg>
-  <span class="bdg r"><i></i><span data-i="stB"></span></span>
-  <h2 data-i="stT"></h2><p data-i="stS"></p>
-  <div class="stg"><div class="stp" style="--r:-8deg"><svg viewBox="0 0 200 200" style="color:#1d4ed8"><defs><path id="st1t" d="M 26,100 A 74,74 0 0 1 174,100"/><path id="st1b" d="M 14,100 A 86,86 0 0 0 186,100"/></defs><circle cx="100" cy="100" r="96" fill="none" stroke="currentColor" stroke-width="5"/><circle cx="100" cy="100" r="62" fill="none" stroke="currentColor" stroke-width="2.5"/><text font-size="15" font-weight="900" letter-spacing="2.4" fill="currentColor" text-anchor="middle"><textPath href="#st1t" startOffset="50%">MS SCOOTER · CHLEF</textPath></text><text font-size="14" font-weight="900" letter-spacing="2" fill="currentColor" text-anchor="middle" dy="3"><textPath href="#st1b" startOffset="50%">VERIFIED · موثّق</textPath></text><text x="100" y="104" font-size="40" font-weight="900" fill="currentColor" text-anchor="middle">✓</text><text x="100" y="128" font-size="17" font-weight="900" fill="currentColor" text-anchor="middle" letter-spacing="1">VERIFIED</text><text x="36" y="104" font-size="14" fill="currentColor" text-anchor="middle">★</text><text x="164" y="104" font-size="14" fill="currentColor" text-anchor="middle">★</text></svg></div><div class="stp" style="--r:5deg"><svg viewBox="0 0 220 150" style="color:#b91c1c"><rect x="6" y="6" width="208" height="138" rx="10" fill="none" stroke="currentColor" stroke-width="5"/><rect x="16" y="16" width="188" height="118" rx="6" fill="none" stroke="currentColor" stroke-width="2"/><text x="110" y="44" font-size="15" font-weight="900" letter-spacing="5" fill="currentColor" text-anchor="middle">SINCE</text><text x="110" y="98" font-size="58" font-weight="900" fill="currentColor" text-anchor="middle" letter-spacing="2">2024</text><text x="110" y="124" font-size="14" font-weight="900" fill="currentColor" text-anchor="middle">منذ 2024 في الميدان</text></svg></div><div class="stp" style="--r:-4deg"><svg viewBox="0 0 220 150" style="color:#15803d"><ellipse cx="110" cy="75" rx="104" ry="68" fill="none" stroke="currentColor" stroke-width="5"/><ellipse cx="110" cy="75" rx="90" ry="55" fill="none" stroke="currentColor" stroke-width="1.8"/><text x="110" y="52" font-size="12" font-weight="900" letter-spacing="3" fill="currentColor" text-anchor="middle">WE BRING YOU</text><text x="110" y="86" font-size="34" font-weight="900" letter-spacing="3" fill="currentColor" text-anchor="middle">THE BEST</text><text x="110" y="112" font-size="14" font-weight="900" fill="currentColor" text-anchor="middle">نجيبولك الأحسن</text></svg></div><div class="stp" style="--r:7deg"><svg viewBox="0 0 200 200" style="color:#7c3aed"><polygon points="100,6 158,22 194,70 194,130 158,178 100,194 42,178 6,130 6,70 42,22" fill="none" stroke="currentColor" stroke-width="5"/><polygon points="100,22 148,35 178,74 178,126 148,165 100,178 52,165 22,126 22,74 52,35" fill="none" stroke="currentColor" stroke-width="2"/><text x="100" y="62" font-size="13" font-weight="900" letter-spacing="3" fill="currentColor" text-anchor="middle">MS SCOOTER</text><text x="100" y="96" font-size="26" font-weight="900" fill="currentColor" text-anchor="middle">SPECIALIST</text><line x1="48" y1="108" x2="152" y2="108" stroke="currentColor" stroke-width="2"/><text x="100" y="132" font-size="14" font-weight="900" fill="currentColor" text-anchor="middle">مختصون في السكوتر</text><text x="100" y="156" font-size="12" font-weight="900" letter-spacing="2" fill="currentColor" text-anchor="middle">★ ★ ★</text></svg></div><div class="stp" style="--r:-6deg"><svg viewBox="0 0 200 200" style="color:#0f766e"><defs><path id="st5t" d="M 26,100 A 74,74 0 0 1 174,100"/><path id="st5b" d="M 14,100 A 86,86 0 0 0 186,100"/></defs><circle cx="100" cy="100" r="96" fill="none" stroke="currentColor" stroke-width="5"/><circle cx="100" cy="100" r="62" fill="none" stroke="currentColor" stroke-width="2.5"/><text font-size="15" font-weight="900" letter-spacing="2.4" fill="currentColor" text-anchor="middle"><textPath href="#st5t" startOffset="50%">MS SCOOTER · ALGÉRIE</textPath></text><text font-size="14" font-weight="900" letter-spacing="2" fill="currentColor" text-anchor="middle" dy="3"><textPath href="#st5b" startOffset="50%">EXPERIENCE · 2024</textPath></text><text x="100" y="104" font-size="40" font-weight="900" fill="currentColor" text-anchor="middle">2024</text><text x="100" y="128" font-size="17" font-weight="900" fill="currentColor" text-anchor="middle" letter-spacing="1">الخبرة</text><text x="36" y="104" font-size="14" fill="currentColor" text-anchor="middle">★</text><text x="164" y="104" font-size="14" fill="currentColor" text-anchor="middle">★</text></svg></div></div>
-  <a id="swa" class="btn lg" target="_blank" rel="noopener" href="#"><svg><use href="#i-wa"/></svg><span data-i="wbt"></span></a>
-  <span hidden><a id="z-ig" href="#"></a><a id="z-tt" href="#"></a></span>
-</div></div></section>
 </main>
 
 <footer><div class="w">
   <div class="fg">
     <div><p class="tag" data-i="ftag"></p></div>
     <div><h4 data-i="fnav"></h4><div class="fl"><a href="#store" data-i="n2"></a><a href="#why" data-i="n3"></a><a href="#how" data-i="n4"></a><a href="#faq" data-i="n6"></a></div></div>
-    <div><h4 data-i="fsv"></h4><div class="fl"><a href="verifier.html" data-i="n1"></a><a href="#tools" data-i="no"></a><a href="temoignage.html" data-i="rk"></a><a id="f-wa" target="_blank" rel="noopener" href="#">WhatsApp</a></div></div>
+    <div><h4 data-i="fsv"></h4><div class="fl"><a href="verifier.html" data-i="n1"></a><a href="tools.html" data-i="no"></a><a href="temoignage.html" data-i="rk"></a><a id="f-wa" target="_blank" rel="noopener" href="#">WhatsApp</a></div></div>
     <div><h4 data-i="fso"></h4><div class="fl"><a id="f-ig" target="_blank" rel="noopener" href="#">Instagram</a><a id="f-tt" target="_blank" rel="noopener" href="#">TikTok</a><a id="f-ad" target="_blank" rel="noopener" href="#"></a></div></div>
   </div>
   <div class="big" aria-hidden="true">MS SCOOTER</div>
@@ -908,7 +932,7 @@ st:['المتجر','La boutique','The store'],sp:['اختر الموديل، ث�
 qph:['ابحث عن دراجة…','Rechercher un scooter…','Search a scooter…'],all:['الكل','Tous','All'],s0:['الترتيب الافتراضي','Tri par défaut','Default order'],s1:['السعر: الأقل','Prix croissant','Price: low to high'],s2:['السعر: الأعلى','Prix décroissant','Price: high to low'],
 none:['لا توجد نتائج.','Aucun résultat.','No results.'],soon:['الكتالوج قريباً. راسلنا على واتساب.','Catalogue bientôt. Écrivez-nous sur WhatsApp.','Catalogue soon. Message us on WhatsApp.'],ask:['اسأل عن الأسعار','Demander les prix','Ask for prices'],
 da:['دج','DA','DA'],from:['ابتداءً من','Dès','From'],od:['عند الطلب','Sur demande','On request'],view:['اختر الباقة','Choisir le pack','Choose pack'],star:['الأكثر طلباً','Le plus choisi','Most chosen'],
-bw:['اختاره %s زبون','%s clients l’ont choisi','%s customers chose it'],zspec:['المواصفات','Caractéristiques','Specifications'],zcol:['الألوان','Couleurs','Colors'],zdemo:['مثال','Exemple','Sample'],zv:['الجهد','Tension','Voltage'],zah:['البطارية','Batterie','Battery'],zw:['المحرك','Moteur','Motor'],zspd:['السرعة القصوى','Vitesse max','Top speed'],zrng:['المدى','Autonomie','Range'],zkg:['الوزن','Poids','Weight'],zchg:['الشاحن','Chargeur','Charger'],two:['اختر باقتك','Choisissez votre pack','Choose your pack'],
+bw:['اختاره %s زبون','%s clients l’ont choisi','%s customers chose it'],bwl:['اختاره %s فقط · قليلون من يختارونه','Seulement %s l’ont choisi · rarement pris','Only %s chose it · rarely taken'],mostv:['الأكثر طلباً · أغلب الزبائن يشترون هذه الباقة','Le plus choisi · la majorité des clients le prend','Most popular · most customers buy this'],few:['قليل من الزبائن يختارونها','Rarement choisi par les clients','Rarely chosen by customers'],layh:['أفقي','Horizontal','Horizontal'],layv:['عمودي','Vertical','Vertical'],zspec:['المواصفات','Caractéristiques','Specifications'],zcol:['الألوان','Couleurs','Colors'],zdemo:['مثال','Exemple','Sample'],zv:['الجهد','Tension','Voltage'],zah:['البطارية','Batterie','Battery'],zw:['المحرك','Moteur','Motor'],zspd:['السرعة القصوى','Vitesse max','Top speed'],zrng:['المدى','Autonomie','Range'],zkg:['الوزن','Poids','Weight'],zchg:['الشاحن','Chargeur','Charger'],two:['اختر باقتك','Choisissez votre pack','Choose your pack'],
 mdl:['%s موديل','%s modèle(s)','%s model(s)'],cnt:['%s نتيجة','%s résultat(s)','%s result(s)'],wlc:['المفضلة','Favoris','Saved'],wlt:['أضيف إلى المفضلة','Ajouté aux favoris','Saved to favourites'],
 qa:['إضافة سريعة','Ajout rapide','Quick add'],shr:['مشاركة','Partager','Share'],cpd:['تم النسخ','Copié','Copied'],cpy:['نسخ العنوان','Copier l’adresse','Copy address'],
 add:['أضف إلى السلة','Ajouter au panier','Add to cart'],added:['أُضيف إلى السلة','Ajouté au panier','Added to cart'],now:['اطلب الآن','Commander','Order now'],adv:['تحدث مع مستشار','Parler à un conseiller','Talk to an advisor'],
@@ -938,15 +962,15 @@ ftag:['دراجتك الكهربائية القادمة تبدأ من <em>الش
 wc:['مرحباً، أريد طلب:','Bonjour, je veux commander :','Hi, I want to order:'],wi:['مرحباً، أريد معلومات عن %s','Bonjour, infos sur %s svp','Hi, info about %s please'],wp:['مرحباً، أريد قائمة الأسعار','Bonjour, je voudrais les prix','Hi, I would like the prices'],
 toast:['زبون من %s طلب %s للتو','Un client de %s vient de commander %s','A customer from %s just ordered %s'],toast0:['تم طلب %s للتو','%s vient d’être commandé','%s was just ordered'],
 sold:['سكوتر مباع','scooters vendus','scooters sold'],wil:['ولاية','wilayas livrées','wilayas delivered'],vid:['فيديو شهادة','vidéos clients','customer videos'],
-n8:['قطع الغيار','Pièces','Parts'],n9:['تباعت','Vendus','Sold'],ey5:['الإكسسوارات','Accessoires','Accessories'],ey6:['زبائننا','Nos clients','Our riders'],
+n8:['قطع الغيار','Pièces','Parts'],n9:['تباعت','Vendus','Sold'],nfd:['بطاقة الوفاء','Carte fidélité','Loyalty card'],ey5:['الإكسسوارات','Accessoires','Accessories'],ey6:['زبائننا','Nos clients','Our riders'],
 pth:['قطع الغيار والإكسسوارات','Pièces et accessoires','Parts & accessories'],ptp:['بطارية، شاحن، خوذة، ماسك… كل ما يحتاجه سكوترك، من الورشة إلى بابك.','Batterie, chargeur, casque, support… tout ce qu’il faut à votre scooter, de l’atelier à votre porte.','Battery, charger, helmet, phone mount… everything your scooter needs, from our workshop to your door.'],
 pcb:['بطاريات','Batteries','Batteries'],pcc:['شواحن','Chargeurs','Chargers'],pch:['خوذات','Casques','Helmets'],pcm:['حوامل','Supports','Mounts'],pco:['أخرى','Autres','Other'],
 pso:['حسب الطلب','Sur commande','On order'],pse:['نفد','Épuisé','Sold out'],pad:['أضف','Ajouter','Add'],pask:['اسأل عن السعر','Demander le prix','Ask the price'],
 pnew:['جديد','Nouveau','New'],ptop:['الأكثر طلباً','Populaire','Popular'],ppro:['عرض','Promo','Deal'],pcp:['متوافق مع','Compatible','Fits'],
-vh:['زبون VIP؟ خصم %s٪ على القطع','Client VIP ? −%s % sur les pièces','VIP rider? %s% off parts'],vp2:['أدخل الرقم التسلسلي لسكوترك (باقة VIP) لتفعيل الخصم.','Entrez le n° de série de votre scooter (pack VIP) pour activer la remise.','Enter your scooter’s serial number (VIP pack) to unlock the discount.'],
-vph:['الرقم التسلسلي','N° de série','Serial number'],vgo:['تفعيل','Activer','Unlock'],vok:['خصم VIP %s٪ مفعّل','Remise VIP %s % activée','VIP %s% discount unlocked'],vch:['تغيير','Changer','Change'],
+vh:['اشتريت سكوتر من عندنا؟ خصم %s٪ على القطع','Vous avez acheté un scooter chez nous ? −%s % sur les pièces','Bought a scooter from us? %s% off parts'],vp2:['اكتب الرقم التسلسلي لسكوترك وسيُخصم المبلغ تلقائياً.','Saisissez le n° de série de votre scooter : la remise se déduit automatiquement.','Enter your scooter’s serial number: the discount is deducted automatically.'],
+vph:['الرقم التسلسلي','N° de série','Serial number'],vgo:['تأكيد','Confirmer','Confirm'],vok:['تم تفعيل خصم %s٪','Remise −%s % activée','%s% discount applied'],vch:['تغيير','Changer','Change'],
 vno:['هذا الرقم غير موجود.','Numéro introuvable.','Serial number not found.'],vns:['هذا السكوتر ليس بباقة VIP.','Ce scooter n’est pas en pack VIP.','This scooter is not on the VIP pack.'],
-vperk:['خصم %s٪ دائم على قطع الغيار','−%s % à vie sur les pièces détachées','%s% off spare parts, for life'],
+
 sdh:['سكوترات تباعت','Scooters vendus','Scooters sold'],sdp:['صور حقيقية لزبائننا يوم الاستلام. الاسم الأول فقط ورقم الوصل مخفي لحماية خصوصيتهم.','Photos réelles de nos clients le jour de la remise. Prénom seulement et n° de reçu masqué pour protéger leur vie privée.','Real photos of our riders on handover day. First name only and a masked receipt number to protect their privacy.'],
 sdpk:['استلمها من المحل','Récupéré au magasin','Picked up in store'],sddl:['تم توصيلها','Livré chez le client','Delivered to the rider'],sdrn:['وصل رقم','Reçu n°','Receipt'],sdpv:['السابق','Précédent','Previous'],sdnx:['التالي','Suivant','Next'],sdwant:['أريد نفس السكوتر','Je veux le même','I want the same'],
 n10:['بطاريتك','Batterie','Battery'],ey7:['أداة مجانية','Outil gratuit','Free tool'],bth:['فحص صحة البطارية','Diagnostic de votre batterie','Battery health check'],
@@ -1010,6 +1034,10 @@ var XCN={white:['أبيض','Blanc','White','#f4f4f5'],black:['أسود','Noir','
 function bslug(b){return String(b).toLowerCase().replace(/[^a-z0-9]/g,'')}
 function blg(b,h){return'<span class="blg"><img src="brand-'+esc(bslug(b))+'.webp" alt="'+esc(b)+'" height="'+h+'" loading="lazy" decoding="async" onerror="this.replaceWith(document.createTextNode(this.alt))"></span>'}
 function isVip(p,i,a){return/vip|premium|gold/i.test(p.n||'')||(a.length===2&&i===1)}
+function isRa(p,i,a){return/ra7a|راحة|rahat|normal|عادي/i.test(p.n||'')||(a.length>2&&i===2&&!isVip(p,i,a))}
+function pkOrd(a){var o=a.map(function(p,i){return i}),w=function(i){return isVip(a[i],i,a)?0:isRa(a[i],i,a)?2:1};return o.sort(function(x,y){return w(x)-w(y)||x-y})}
+function getLay(){var v=null;try{v=localStorage.getItem('ms-lay')}catch(e){}return v==='h'||v==='v'?v:(window.matchMedia&&matchMedia('(max-width:640px)').matches?'h':'v')}
+function setLay(v){try{localStorage.setItem('ms-lay',v)}catch(e){}}
 function hasVip(c){var a=pkOf(c);return a.some(function(p,i){return isVip(p,i,a)})}
 var SPEC_DEMO=true; /* true = مواصفات عشوائية تجريبية للموديلات اللي ما عندهاش sp في data.js — بدّلها false باش تختفي */
 var FTP=[['إضاءة LED أمامية وخلفية','Phares LED avant/arrière','LED front & rear lights'],['فرامل قرص أمامية','Frein à disque avant','Front disc brake'],['فرامل قرص خلفية','Frein à disque arrière','Rear disc brake'],['شاشة رقمية','Écran digital','Digital display'],['مدخل USB للشحن','Prise USB','USB charging port'],['مفتاح بدون تلامس (Keyless)','Démarrage sans clé','Keyless start'],['نظام إنذار','Alarme antivol','Anti-theft alarm'],['إطارات بدون أنبوب','Pneus tubeless','Tubeless tyres'],['مساعد صعود الطلعات','Aide en côte','Hill-start assist'],['ماصات صدمات مزدوجة','Double amortisseurs','Dual shock absorbers'],['مقعد مريح مزدوج','Selle double confort','Comfort dual seat'],['وضع Eco / Sport','Modes Eco / Sport','Eco / Sport modes'],['إشارات انعطاف LED','Clignotants LED','LED indicators'],['صندوق تخزين تحت المقعد','Coffre sous la selle','Under-seat storage'],['مرآتين قابلة للطي','Rétroviseurs rabattables','Foldable mirrors']];
@@ -1028,7 +1056,7 @@ var waN=function(){var n=String(S.whatsapp||'791977957').replace(/\D/g,'');if(n[
 var wa=function(x){return'https://wa.me/'+waN()+'?text='+encodeURIComponent(x)};
 var pkOf=function(c){return(c.pk||[]).filter(function(p){return p.n||p.p})};
 var minP=function(c){return pkOf(c).reduce(function(a,p){return p.p>0&&(a==0||p.p<a)?+p.p:a},0)};
-var bwOf=function(c){var m=pkOf(c).reduce(function(a,p){return a+(+p.bw||0)},0);return m||((P.by||{})[(c.b+c.m).toLowerCase().replace(/[^a-z0-9\u0600-\u06ff]/g,'')]||0)};
+var bwOf=function(c){var m=pkOf(c).reduce(function(a,p,i,ar){return a+(isRa(p,i,ar)?0:(+p.bw||0))},0);return m||((P.by||{})[(c.b+c.m).toLowerCase().replace(/[^a-z0-9\u0600-\u06ff]/g,'')]||0)};
 var cid=function(c){return c.b+'|'+c.m};
 var gtxt=function(g){return g?(L=='ar'?g.a:L=='fr'?g.f:g.e)||g.f||g.a||g.e||'':''},gOn=function(p){return p.g&&p.g.end>Date.now()&&gtxt(p.g)};
 var cd=function(ms){var s=Math.max(0,Math.floor(ms/1000)),d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60);return(d?d+'d ':'')+h+'h '+m+'m '+s%60+'s'};
@@ -1105,8 +1133,12 @@ try{vipSer=localStorage.getItem('ms-vip')||''}catch(e){}
 if(DEMO_ON&&!PI.length){PI=pDemo();PDEMO=true;PCT=PCT||10}
 if(DEMO_ON&&!SD.length){SD=sDemo();SDEMO=true}
 function nzs(x){return String(x||'').toUpperCase().replace(/[\s-]+/g,'')}
-function vipCheck(v){if(PDEMO&&nzs(v)==='VIP')return'ok';var k=nzs(v),D=window.MS_DATA||[],r=null;for(var i=0;i<D.length;i++)if(nzs(D[i].s)===k){r=D[i];break}return!r?'vno':r.v?'ok':'vns'}
+function vipCheck(v){if(PDEMO&&nzs(v)==='VIP')return'ok';var k=nzs(v),D=window.MS_DATA||[],r=null;for(var i=0;i<D.length;i++)if(nzs(D[i].s)===k){r=D[i];break}return!r?'vno':'ok'}
 function vipOn(){return PCT>0&&!!vipSer}
+var PBASE=PCT,CUST=5;
+function loyFull(k){var R=window.MS_REP||[];for(var i=0;i<R.length;i++)if(nzs(R[i].s)===k)return!!(R[i].ly&&R[i].ly.n>=6);return false}
+function pctFor(){if(PDEMO)return;var k=nzs(vipSer),D=window.MS_DATA||[],v=0;if(k){for(var i=0;i<D.length;i++)if(nzs(D[i].s)===k){v=CUST;if(D[i].v)v=Math.max(CUST,PBASE);break}if(loyFull(k))v=Math.max(v,50)}PCT=v>0?v:PBASE}
+window.MSVIP={set:function(s){vipSer=s;try{localStorage.setItem('ms-vip',s)}catch(e){}pctFor();parts();renderCart()}};
 function unit(i){return i.part&&vipOn()?Math.round(i.p*(100-PCT)/100):i.p}
 function vdisc(){return vipOn()?cart.reduce(function(a,i){return a+(i.part?(i.p-unit(i))*i.q:0)},0):0}
 function partsOn(){return PI.length>0&&PCT>0}
@@ -1137,13 +1169,13 @@ function cartWA(labels){var f=$('orderForm'),st=$('orderStatus'),w=wilName();if(
  if(base){var items=cart.map(function(i){return i.q+'x '+i.n}).join(', '),packs=cart.map(function(i){return i.pk}).filter(Boolean).join(', ');
   try{fetch(base+'/order',{method:'POST',keepalive:true,headers:{'Content-Type':'application/json'},body:JSON.stringify({name:$('orderName').value.trim(),phone:$('orderPhone').value.trim(),wilaya:Number(wsel)+1,model:items.slice(0,80),pack:packs.slice(0,80),delivery:d.value,note:(cartExtra()+'via WhatsApp | Total: '+fmt(total())+' | '+items).slice(0,300),lang:L,t:Date.now()-orderStartedAt,website:f.elements.website.value})}).catch(function(){})}catch(e){}}
  window.open(wa(msg),'_blank','noopener');say(q3('تم فتح واتساب — اضغط إرسال','WhatsApp ouvert — appuyez sur envoyer','WhatsApp opened — press send'))}
-function cartMsg(){var l=cart.map(function(i){return'• '+i.q+'× '+i.n+' — '+i.pk+(i.p?' ('+fmt(unit(i))+')':'')+(i.part&&vipOn()?' 👑':'')}).join('\n'),tt=total(),w=wilName();return t('wc')+'\n'+l+(vdisc()?'\n👑 VIP -'+PCT+'%: -'+fmt(vdisc())+' ('+vipSer+')':'')+(tt?'\n'+t('tot')+': '+fmt(tt):'')+(w?'\n📍 '+t('wlw')+': '+w:'')}
+function cartMsg(){var l=cart.map(function(i){return'• '+i.q+'× '+i.n+' — '+i.pk+(i.p?' ('+fmt(unit(i))+')':'')+(i.part&&vipOn()?' 👑':'')}).join('\n'),tt=total(),w=wilName();return t('wc')+'\n'+l+(vdisc()?'\n🛵 Client MS Scooter -'+PCT+'%: -'+fmt(vdisc())+' ('+vipSer+')':'')+(tt?'\n'+t('tot')+': '+fmt(tt):'')+(w?'\n📍 '+t('wlw')+': '+w:'')}
 async function submitOrder(e,labels){e.preventDefault();if(orderBusy)return;var status=$('orderStatus'),btn=$('co'),w=wilName();if(!w){status.textContent=labels.missing;$('wsel').focus();return}
  var base=String(S.order_url||'').replace(/\/+$/,'');if(!base){status.textContent=labels.error;window.open(wa(cartMsg()),'_blank','noopener');return}
  if(purgeOS()){renderCart();status.textContent=osMsg();return}
  var ge=ordGuard($('orderName').value,$('orderPhone').value);if(ge){status.textContent=ge;$('orderPhone').focus();return}
  orderBusy=true;btn.disabled=true;status.textContent=labels.wait;
- var items=cart.map(function(i){return i.q+'x '+i.n}).join(', '),packs=cart.map(function(i){return i.pk}).filter(Boolean).join(', '),extra=String($('orderNote').value||'').trim(),note=cartExtra()+(extra?extra+' | ':'')+'Total: '+fmt(total())+(vdisc()?' | VIP -'+PCT+'% ('+vipSer+')':'')+' | '+items;
+ var items=cart.map(function(i){return i.q+'x '+i.n}).join(', '),packs=cart.map(function(i){return i.pk}).filter(Boolean).join(', '),extra=String($('orderNote').value||'').trim(),note=cartExtra()+(extra?extra+' | ':'')+'Total: '+fmt(total())+(vdisc()?' | Client -'+PCT+'% ('+vipSer+')':'')+' | '+items;
  var payload={name:$('orderName').value.trim(),phone:$('orderPhone').value.trim(),wilaya:Number(wsel)+1,model:items.slice(0,80),pack:packs.slice(0,80),delivery:$('orderDelivery').value,note:note.slice(0,300),lang:L,t:Date.now()-orderStartedAt,website:$('orderForm').elements.website.value};
  try{var response=await fetch(base+'/order',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)}),data=await response.json();if(!response.ok||!data.ok)throw new Error(data.error||'request');ordMark($('orderPhone').value);status.textContent=labels.success+data.ref;cart=[];wsel='';orderStartedAt=0;try{localStorage.removeItem('ms-cart');localStorage.removeItem('ms-wil')}catch(e){}save();say(labels.success+data.ref)}catch(err){status.textContent=labels.error;btn.disabled=false;orderBusy=false;return}
  orderBusy=false;btn.disabled=false;}
@@ -1175,13 +1207,16 @@ function say(x){tt.textContent=x;tt.classList.remove('hide');tt.style.animation=
 function recent(){var R=(P.recent||[]).filter(function(r){return r.m});if(!R.length||md.classList.contains('on')||dr.classList.contains('on')||document.visibilityState!=='visible')return;var r=R[tn++%R.length];say(fm(t(r.w?'toast':'toast0'),r.w?[r.w,r.m]:[r.m]))}
 tt.onclick=function(){tt.classList.add('hide');$('store').scrollIntoView({behavior:'smooth'})};
 /* ---- product dialog ---- */
-function openP(c){lastF=document.activeElement;var ph=c.ph||[],pks=pkOf(c),k=0,qn=1;pks.forEach(function(p,i){if(p.s==1&&!k)k=i});setHash('#p='+encodeURIComponent(cid(c)));
+function openP(c){lastF=document.activeElement;var ph=c.ph||[],pks=pkOf(c),k=pks.length>2?2:0,qn=1;if(pks.length<=2)pks.forEach(function(p,i){if(p.s==1&&!k)k=i});setHash('#p='+encodeURIComponent(cid(c)));
  var th=ph.length>1?'<div class="th2" dir="ltr">'+ph.map(function(p,i){return'<img data-t="'+i+'" src="'+esc(p)+'" alt="" width="64" height="50" loading="lazy" class="'+(i?'':'on')+'">'}).join('')+'</div>':'';
- md.innerHTML='<div class="dl"><button id="mx" type="button" class="ib x" aria-label="'+t('close')+'">'+ic('x')+'</button><div class="mg"><div><div class="ph">'+(ph.length?'<img id="mi" src="'+esc(ph[0])+'" alt="'+esc(c.b+' '+c.m)+'">':'<b>'+esc(c.b)+'</b>')+'</div>'+th+'</div><div><span class="bdg r">'+esc(c.b)+'</span><h3>'+esc(c.m)+'</h3><div class="dtr"><span>'+ic('truck')+t('b1')+'</span><span>'+ic('shield')+t('b2')+'</span><span>'+ic('wrench')+t('b3')+'</span></div>'+specsHtml(c)+'<p style="color:var(--mu);margin-top:12px">'+t('two')+'</p><div class="pk" role="radiogroup">'+
- pks.map(function(p,i){return'<label class="pkc'+(i===k?' sel':'')+(isVip(p,i,pks)?' vip':'')+'"><input type="radio" name="pk" value="'+i+'"'+(i===k?' checked':'')+'>'+(isVip(p,i,pks)?'<span class="xvs">👑 VIP</span>':'')+'<span class="hdr"><span class="n">'+esc(p.n)+(p.s==1?' · '+t('star'):'')+'</span><b class="pr">'+oldP(p)+(p.p?fmt(p.p):'—')+offB(p)+'</b></span>'+(p.bw>0?'<span class="gf xlive"><i></i><span>'+fm(t('bw'),['<b class="cnt" data-n="'+(+p.bw)+'">'+num(p.bw)+'</b>'])+'</span></span>':'')+'<ul>'+String(p.d||'').split(/[+\n;]/).map(function(x){return x.trim()}).filter(Boolean).map(function(x){return'<li>'+ic('ok')+'<span>'+esc(x)+'</span></li>'}).join('')+(isVip(p,i,pks)&&partsOn()?'<li class="vperk">'+ic('ok')+'<span>👑 '+fm(t('vperk'),[PCT])+'</span></li>':'')+'</ul>'+giftBox(p)+'</label>'}).join('')+'</div><span class="gf" id="gg"></span>'+
+ md.innerHTML='<div class="dl"><button id="mx" type="button" class="ib x" aria-label="'+t('close')+'">'+ic('x')+'</button><div class="mg"><div><div class="ph">'+(ph.length?'<img id="mi" src="'+esc(ph[0])+'" alt="'+esc(c.b+' '+c.m)+'">':'<b>'+esc(c.b)+'</b>')+'</div>'+th+'</div><div><span class="bdg r">'+esc(c.b)+'</span><h3>'+esc(c.m)+'</h3><div class="dtr"><span>'+ic('truck')+t('b1')+'</span><span>'+ic('shield')+t('b2')+'</span><span>'+ic('wrench')+t('b3')+'</span></div>'+specsHtml(c)+'<p style="color:var(--mu);margin-top:12px">'+t('two')+'</p><div class="lay" role="group"><button type="button" data-l="h">▥ '+t('layh')+'</button><button type="button" data-l="v">☰ '+t('layv')+'</button></div><div class="pk lay-'+getLay()+'" role="radiogroup">'+
+ pkOrd(pks).map(function(i){var p=pks[i];return'<label class="pkc'+(i===k?' sel':'')+(isVip(p,i,pks)?' vip':'')+(isRa(p,i,pks)?' ra':(isVip(p,i,pks)?'':' std'))+'"><input type="radio" name="pk" value="'+i+'"'+(i===k?' checked':'')+'>'+(isVip(p,i,pks)?'<span class="xvs">👑 VIP</span>':'')+'<span class="hdr"><span class="n">'+esc(p.n)+(p.s==1&&!isRa(p,i,pks)?' · '+t('star'):'')+'</span><b class="pr">'+oldP(p)+(p.p?fmt(p.p):'—')+offB(p)+'</b></span>'+((p.bw>0||isRa(p,i,pks))?(isRa(p,i,pks)?'<span class="xfew">📉 '+(p.bw>0?fm(t('bwl'),['<b class="cnt" data-n="'+(+p.bw)+'">'+num(p.bw)+'</b>']):t('few'))+'</span>':'<span class="gf xlive"><i></i><span>'+fm(t('bw'),['<b class="cnt" data-n="'+(+p.bw)+'">'+num(p.bw)+'</b>'])+'</span></span>'):'')+(isVip(p,i,pks)?'<span class="xmost">🔥 '+t('mostv')+'</span>':'')+'<ul>'+String(p.d||'').split(/[+\n;]/).map(function(x){return x.trim()}).filter(Boolean).map(function(x){return'<li>'+ic('ok')+'<span>'+esc(x)+'</span></li>'}).join('')+'</ul>'+giftBox(p)+'</label>'}).join('')+'</div><span class="gf" id="gg"></span>'+
  '<div class="act"><div class="qty"><button type="button" id="qm" aria-label="-">'+ic('minus')+'</button><b id="qv">1</b><button type="button" id="qp" aria-label="+">'+ic('plus')+'</button></div><button type="button" class="btn" id="ad">'+ic('bag')+t('add')+'</button><a id="no" class="btn out" target="_blank" rel="noopener" href="#">'+ic('wa')+t('now')+'</a></div><button type="button" class="btn lg blk" id="oqb" style="margin-top:10px">'+ic('check')+q3('اطلب الآن · استمارة الطلب','Commander · formulaire','Order now · order form')+'</button><a id="mw" class="btn out blk" target="_blank" rel="noopener" href="'+wa(fm(t('wi'),[c.b+' '+c.m]))+'" style="margin-top:10px">'+t('adv')+'</a>'+
  '<div class="sub"><button type="button" class="btn out" id="mh">'+ic('heart')+t('wlc')+'</button><button type="button" class="btn out" id="ms">'+ic('share')+t('shr')+'</button></div></div></div></div>';
  md.classList.add('on');lock(1);$('mx').onclick=closeAll;$('mx').focus();
+ (function(){var pkb=md.querySelector('.pk'),bs=md.querySelectorAll('.lay button');function ap(v){pkb.classList.toggle('lay-h',v==='h');pkb.classList.toggle('lay-v',v==='v');bs.forEach(function(b){b.classList.toggle('on',b.dataset.l===v)})}
+  ap(getLay());bs.forEach(function(b){b.onclick=function(){setLay(b.dataset.l);ap(b.dataset.l)}});
+  if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches))md.querySelectorAll('.pkc.vip').forEach(function(v){v.addEventListener('pointermove',function(e){if(e.pointerType==='touch')return;var r=v.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;v.style.setProperty('--ry',(x*8)+'deg');v.style.setProperty('--rx',(-y*8)+'deg')});v.addEventListener('pointerleave',function(){v.style.setProperty('--rx','0deg');v.style.setProperty('--ry','0deg')})})})();
  function sync(){var p=pks[k];if(!c.os)$('no').href=wa(t('wc')+'\n• '+qn+'× '+c.b+' '+c.m+' — '+p.n+(p.p?' ('+fmt(p.p)+')':''));$('qv').textContent=qn;var g=$('gg');if(gOn(p)){g.dataset.e=p.g.end;g.dataset.x=gtxt(p.g)}else{delete g.dataset.e;g.textContent=''}tick()}
  function tick(){var g=$('gg');if(g&&g.dataset.e)g.textContent=fm(t('ge'),[g.dataset.x,cd(g.dataset.e-Date.now())])}
  md.querySelectorAll('input[name=pk]').forEach(function(r){r.onchange=function(){k=+r.value;md.querySelectorAll('.pkc').forEach(function(l,i){l.classList.toggle('sel',i===k)});sync()}});
@@ -1201,7 +1236,7 @@ function openP(c){lastF=document.activeElement;var ph=c.ph||[],pks=pkOf(c),k=0,q
 /* ---- store ---- */
 function card(c,i){var ph=(c.ph||[])[0],m=minP(c),b=document.createElement('div');b.tabIndex=0;b.setAttribute('role','button');b.setAttribute('aria-label',c.b+' '+c.m);b.className='card pc rv'+(c.os?' os':'');b.dataset.tilt='';b.style.setProperty('--d',(i%4)*70+'ms');var n=bwOf(c),pk=pkOf(c),star=pk.some(function(p){return p.s==1}),inW=wl.indexOf(cid(c))>-1;
  b.innerHTML='<div class="ph"><button type="button" class="hrt'+(inW?' on':'')+'" aria-label="'+t('wlc')+'" aria-pressed="'+inW+'">'+ic('heart')+'</button>'+(c.os?'<span class="xos">🚫 '+q3('نفد المخزون','Rupture de stock','Out of stock')+'</span>':'')+(star&&!c.os?'<span class="bdg r">'+ic('star').replace('<svg','<svg style="width:14px;height:14px"')+t('star')+'</span>':'')+(hasVip(c)?'<span class="xstp">👑 VIP</span>':'')+(DEMO_ON?'<span class="xdemo">'+t('zdemo')+'</span>':'')+(ph?'<img src="'+esc(ph)+'" alt="'+esc(c.b+' '+c.m)+'" width="480" height="360" loading="lazy" decoding="async">':'<b>'+esc(c.b)+'</b>')+'</div><div class="t"><div><small class="bl">'+blg(c.b,16)+esc(c.b)+'</small><h3>'+esc(c.m)+'</h3></div><span class="pr">'+(minOld(c)>m&&m?'<s class="old">'+fmt(minOld(c))+'</s>':'')+(m?fmt(m):t('od'))+(minOld(c)>m&&m?'<span class="off">-'+Math.round(100*(minOld(c)-m)/minOld(c))+'%</span>':'')+'</span></div>'+(minGifts(c)?'<span class="pill">🎁 '+q3('+ هدايا مجانية','+ cadeaux offerts','+ free gifts')+'</span>':'')+(n?'<span class="pill xlive"><i></i>'+fm(t('bw'),[num(n)])+'</span>':'')+'<div class="rw2"><span class="go">'+t('view')+ic('ch').replace('<svg','<svg style="transform:scaleX('+(L=='ar'?-1:1)+')"')+'</span>'+'<a class="wab" target="_blank" rel="noopener" href="'+wa(fm(t('wi'),[c.b+' '+c.m]))+'" aria-label="WhatsApp" title="WhatsApp">'+ic('wa')+'</a>'+(pk.length&&!c.os?'<button type="button" class="qa" aria-label="'+t('qa')+'" title="'+t('qa')+'">'+ic('bag')+'</button>':'')+'</div>';
- b.onclick=function(e){if(e.target.closest('.wab')){e.stopPropagation();return}var h=e.target.closest('.hrt'),q=e.target.closest('.qa');if(h){e.stopPropagation();toggleW(c);h.classList.toggle('on',wl.indexOf(cid(c))>-1);if(onlyW)store();return}if(q&&!c.os){e.stopPropagation();var k=0;pk.forEach(function(p,j){if(p.s==1&&!k)k=j});addCart(c,k,1);return}openP(c)};
+ b.onclick=function(e){if(e.target.closest('.wab')){e.stopPropagation();return}var h=e.target.closest('.hrt'),q=e.target.closest('.qa');if(h){e.stopPropagation();toggleW(c);h.classList.toggle('on',wl.indexOf(cid(c))>-1);if(onlyW)store();return}if(q&&!c.os){e.stopPropagation();var k=pk.length>2?2:0;if(pk.length<=2)pk.forEach(function(p,j){if(p.s==1&&!k)k=j});addCart(c,k,1);return}openP(c)};
  b.onkeydown=function(e){if((e.key==='Enter'||e.key===' ')&&e.target===b){e.preventDefault();openP(c)}};return b}
 function brandsOf(){var br=[];CAT.forEach(function(c){if(br.indexOf(c.b)<0)br.push(c.b)});return br}
 function tiles(){var br=brandsOf(),ct=$('ct'),cc=cur===''?'*':cur;ct.classList.toggle('hide',br.length<2);if(br.length<2){ct.innerHTML='';return}
@@ -1413,13 +1448,13 @@ function pChips(){var pr=PCATS.filter(function(k){return PI.some(function(p){ret
  var box=$('pchips');box.innerHTML=pr.length>1?['*'].concat(pr.map(function(k){return k[0]})).map(function(c){var k=c==='*'?null:pCat(c);return'<button type="button" class="chip'+(c===pcat?' on':'')+'" data-c="'+c+'">'+(k?ic(k[2]):'')+t(k?k[1]:'all')+'</button>'}).join(''):'';
  box.querySelectorAll('.chip').forEach(function(x){x.onclick=function(){pcat=x.dataset.c;pChips();pGrid()}})}
 function pGrid(){var g=$('pgrid'),list=PI.filter(function(p){return pcat==='*'||p.c===pcat});g.innerHTML='';list.forEach(function(p,i){g.appendChild(pCard(p,i))});reveal()}
-function vBox(){var v=$('vbx');if(PCT<=0){v.classList.add('hide');return}v.classList.remove('hide');v.classList.toggle('on',vipOn());
+function vBox(){var v=$('vbx');v.classList.remove('hide');v.classList.toggle('on',vipOn());
  v.innerHTML=vipOn()?'<b>'+ic('check')+fm(t('vok'),[PCT])+'</b><span class="vs" dir="ltr">'+esc(maskSer(vipSer))+'</span><button type="button" class="btn out" id="vch">'+t('vch')+'</button>'
- :'<div><b>👑 '+fm(t('vh'),[PCT])+'</b><small>'+t('vp2')+'</small></div><form id="vf2"><input class="inp" id="vsn" autocomplete="off" dir="ltr" placeholder="'+esc(t('vph'))+'" aria-label="'+esc(t('vph'))+'"><button class="btn" type="submit">'+t('vgo')+'</button></form><small id="vmsg" role="status" aria-live="polite"></small>';
- var f2=$('vf2');if(f2)f2.onsubmit=function(e){e.preventDefault();var x=$('vsn').value.trim();if(!x)return;var r=vipCheck(x);if(r==='ok'){vipSer=x;try{localStorage.setItem('ms-vip',x)}catch(z){}parts();renderCart();say(fm(t('vok'),[PCT]))}else $('vmsg').textContent=t(r)};
- var ch=$('vch');if(ch)ch.onclick=function(){vipSer='';try{localStorage.removeItem('ms-vip')}catch(z){}parts();renderCart()}}
+ :'<div><b>👑 '+fm(t('vh'),[Math.max(PBASE,CUST)])+'</b><small>'+t('vp2')+'</small></div><form id="vf2"><input class="inp" id="vsn" autocomplete="off" dir="ltr" placeholder="'+esc(t('vph'))+'" aria-label="'+esc(t('vph'))+'"><button class="btn" type="submit">'+t('vgo')+'</button></form><small id="vmsg" role="status" aria-live="polite"></small>';
+ var f2=$('vf2');if(f2)f2.onsubmit=function(e){e.preventDefault();var x=$('vsn').value.trim();if(!x)return;var r=vipCheck(x);if(r==='ok'){vipSer=x;try{localStorage.setItem('ms-vip',x)}catch(z){}pctFor();parts();renderCart();say(fm(t('vok'),[PCT]))}else $('vmsg').textContent=t(r)};
+ var ch=$('vch');if(ch)ch.onclick=function(){vipSer='';try{localStorage.removeItem('ms-vip')}catch(z){}pctFor();parts();renderCart()}}
 function parts(){var on=PI.length>0;$('parts').classList.toggle('hide',!on);document.querySelectorAll('.nav-parts').forEach(function(a){a.classList.toggle('hide',!on)});if(!on)return;
- if(vipSer&&!PDEMO&&vipCheck(vipSer)!=='ok'){vipSer='';try{localStorage.removeItem('ms-vip')}catch(z){}}
+ if(vipSer&&!PDEMO&&vipCheck(vipSer)!=='ok'){vipSer='';try{localStorage.removeItem('ms-vip')}catch(z){}}pctFor();
  vBox();pChips();pGrid()}
 /* ---- sold scooters: hanging polaroid carousel ---- */
 function sdate(d){var m=/^(\d{4})-(\d\d)-(\d\d)/.exec(d||'');return m?m[3]+'/'+m[2]+'/'+m[1]:''}
@@ -1457,7 +1492,7 @@ function coverflow(root,S){if(plK)plK();
  var ro=window.ResizeObserver?new ResizeObserver(layout):null;if(ro)ro.observe(root);else addEventListener('resize',layout);
  var io2=window.IntersectionObserver?new IntersectionObserver(function(es){vis=es[0].isIntersecting}):null;if(io2)io2.observe(root);
  layout();plK=function(){clearInterval(at);if(ro)ro.disconnect();if(io2)io2.disconnect();removeEventListener('resize',layout);plK=null}}
-function sold(){var on=SD.length>0;$('sold').classList.toggle('hide',!on);document.querySelectorAll('.nav-sold').forEach(function(a){a.classList.toggle('hide',!on)});if(!on){if(plK)plK();return}
+function sold(){return;var on=SD.length>0;$('sold').classList.toggle('hide',!on);document.querySelectorAll('.nav-sold').forEach(function(a){a.classList.toggle('hide',!on)});if(!on){if(plK)plK();return}
  var S=[];SD.forEach(function(x){(x.ph||[]).slice(0,3).forEach(function(f){S.push({img:f,title:x.m,s:x})})});
  coverflow($('plr'),S);if(SDEMO)$('plr').insertAdjacentHTML('beforeend','<span class="xdemo" style="position:absolute;inset:14px 14px auto auto;z-index:50">'+t('zdemo')+'</span>')}
 /* ---- battery health check ---- */
@@ -1497,7 +1532,7 @@ function bRes(){var r=$('br'),dg=BDG.some(function(k){return BS.sy[k]});
   +'<div class="bact"><a class="btn" target="_blank" rel="noopener" href="'+wa(msg)+'">'+ic('wa')+t('bwa')+'</a>'+(hasB?'<button type="button" class="btn out" id="bsb">'+ic('bat')+t('bsb')+'</button>':'')+'</div><p class="bnt">'+t('bnt')+'</p>';
  requestAnimationFrame(function(){var g=r.querySelector('.pg');if(g)g.style.strokeDashoffset=off});
  var sb=$('bsb');if(sb)sb.onclick=function(){pcat='battery';pChips();pGrid();var s=$('parts');window.scrollTo({top:s.getBoundingClientRect().top+scrollY-70,behavior:rm?'auto':'smooth'})}}
-function battery(){bForm();bRes()}
+function battery(){}
 /* ---- apply language ---- */
 function apply(){H.lang=L;H.dir=L==='ar'?'rtl':'ltr';
  document.querySelectorAll('[data-i]').forEach(function(e){var v=t(e.dataset.i);if(e.dataset.i==='ftag')e.innerHTML=v;else e.textContent=v});document.querySelectorAll('[data-ph]').forEach(function(e){e.placeholder=t(e.dataset.ph)});
@@ -1554,7 +1589,7 @@ function logo(){return'<img src="logo.webp" alt="MS Scooter" width="60" height="
 function hd(title){return'<div class="cfhd">'+logo()+'<b>'+esc(title)+'</b><button type="button" class="ib cfx2" data-a="x" aria-label="Close"><svg><use href="#i-x"/></svg></button></div>'}
 function models(){st=null;ov.innerHTML='<div class="cfw ml">'+hd(t(X.ti))+'<div class="pnl"><div class="cfm">'+(CAT.length?CAT.map(function(m,i){var p=minP(m);return'<button type="button" data-a="m" data-i="'+i+'"'+(m.os?' disabled aria-disabled="true" style="opacity:.5;cursor:not-allowed"':'')+'><div class="im2">'+(m.ph&&m.ph[0]?'<img loading="lazy" decoding="async" src="'+esc(m.ph[0])+'" alt="'+esc(nm(m))+'">':'<b style="color:var(--mu)">'+esc(m.b)+'</b>')+'</div><div class="nf"><b>'+esc(nm(m))+'</b><small>'+(m.os?'🚫 '+t(['نفد المخزون','Rupture de stock','Out of stock']):p?t(X.fr)+' '+da(p):t(X.ask))+'</small></div></button>'}).join(''):'<p style="color:var(--mu)">'+t(X.em)+'</p>')+'</div></div></div>'}
 function start(i){if(CAT[i]&&CAT[i].os)return;c=CAT[i];pks=(c.pk||[]).filter(function(p){return p.n||p.p});var mx=0;vip=-1;pks.forEach(function(p,j){if(+p.p>mx){mx=+p.p;vip=j}});if(pks.filter(function(p){return+p.p===mx}).length>1||pks.length<2)vip=-1;
- var b0=grp('bat')[0];st={step:0,max:0,pk:pks.length?Math.max(0,pks.map(function(p){return p.s==1}).indexOf(true)):-1,col:(c.cl||[])[0]||'',acc:{},ctl:0,bat:b0?b0.id:'',dis:'',cnt:'',dl:'ship',w:'',img:0,asked:0,upg:0,dd:0,ok:0};if(vip>=0&&st.pk===vip)st.asked=1;frame(0)}
+ var b0=grp('bat')[0];st={step:0,max:0,pk:pks.length?(pks.length>2?2:Math.max(0,pks.map(function(p){return p.s==1}).indexOf(true))):-1,col:(c.cl||[])[0]||'',acc:{},ctl:0,bat:b0?b0.id:'',dis:'',cnt:'',dl:'ship',w:'',img:0,asked:0,upg:0,dd:0,ok:0};if(vip>=0&&st.pk===vip)st.asked=1;frame(0)}
 function frame(k){ov.innerHTML='<div class="cfw">'+hd(nm(c))+'<div class="mini"><div class="im" id="stim"></div><div class="mi"><small id="stl"></small><div class="thm" id="thm"></div></div></div><div class="cfp"><div class="cfpt"><b id="cfs"></b><span id="cfn" dir="ltr"></span></div><div class="cfseg" id="cfseg"></div></div><div class="pnl" id="pnl"></div><div class="cfbar" id="cfbar"></div></div>';swipe(q('#pnl'));img();go(k||0)}
 function swipe(p){var x0=0,y0=0;p.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});p.addEventListener('touchend',function(e){var dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;if(Math.abs(dx)<90||Math.abs(dy)>Math.abs(dx)*.5)return;var fw=H.dir==='rtl'?dx>0:dx<0;if(fw){if(st.step<STEPS.length-1)next()}else if(st.step)go(st.step-1)},{passive:true})}
 function img(){var ph=c.ph||[],k=Math.min(st.img,Math.max(0,ph.length-1));q('#stim').innerHTML=ph.length?'<img decoding="async" src="'+esc(ph[k])+'" alt="'+esc(nm(c))+'">':'<b style="font-size:13px;color:var(--mu)">'+esc(c.b)+'</b>';q('#thm').innerHTML=ph.length>1?ph.slice(0,5).map(function(p,j){return'<button type="button" data-a="th" data-k="'+j+'" class="'+(j===k?'on':'')+'" aria-label="'+(j+1)+'"><img loading="lazy" decoding="async" src="'+esc(p)+'" alt=""></button>'}).join(''):''}
@@ -1636,113 +1671,6 @@ function lb(){document.getElementById('cfbt').textContent=t(X.bt)}lb();
 document.querySelectorAll('#lang button').forEach(function(b){b.addEventListener('click',function(){setTimeout(function(){lb();if(ov.classList.contains('on')){if(st)frame(st.step);else models()}},60)})});
 if(location.hash==='#config')open_();
 });
-</script>
-<script>
-(function(){
-var $=function(i){return document.getElementById(i)},H=document.documentElement,LI={ar:0,fr:1,en:2},lg=function(){return LI[H.lang]||0};
-var T={ey:['أدوات','Outils','Tools'],h:['ابحث عن سكوترك برقمه التسلسلي','Retrouvez votre scooter par son n° de série','Find your scooter by serial number'],p:['اكتب الرقم التسلسلي ونقرأ بيانات سكوترك تلقائياً، ثم احصل على فيشة A4 بمداه الأقصى.','Saisissez le n° de série : les infos du scooter sont lues automatiquement, puis imprimez la fiche A4 avec son autonomie.','Enter the serial: scooter data is read automatically, then print the A4 sheet with its range.'],
-l1:['الاسم (اختياري)','Nom (optionnel)','Name (optional)'],l2:['الرقم التسلسلي (اختياري)','N° de série (optionnel)','Serial number (optional)'],l3:['اسم السكوتر','Nom du scooter','Scooter name'],l4:['جهد البطارية (V)','Batterie (V)','Battery (V)'],l5:['سعة البطارية (Ah)','Capacité (Ah)','Capacity (Ah)'],l6:['جهد الشاحن (V)','Chargeur (V)','Charger (V)'],l7:['تيار الشاحن (A)','Courant chargeur (A)','Charger (A)'],l8:['قوة المحرك (W)','Moteur (W)','Motor (W)'],
-lm:['اترك لنا رسالة','Laissez-nous un message','Leave us a message'],ad0:['مستشارك الخبير','Votre conseiller expert','Your expert advisor'],msl:['اترك لنا رسالة (شكر أو ملاحظة)','Laissez-nous un message (merci, avis…)','Leave us a message (thanks, feedback…)'],msb:['أرسل عبر واتساب','Envoyer sur WhatsApp','Send on WhatsApp'],
-tv:['علامات موثوقة نقدمها','Marques de confiance que nous proposons','Trusted brands we carry'],tn:['زبون يثقون بنا','clients nous font confiance','riders trust us'],thx:['شكراً {n} على ثقتك في MS Scooter. نحن دائماً معك.','Merci {n} de votre confiance en MS Scooter. Nous restons à vos côtés.','Thank you {n} for trusting MS Scooter. We are always here for you.'],
-ih:['ادفع على دفعتين','Payez en 2 parties','Pay in 2 parts'],ihp:['ما عندكش المبلغ كامل؟ ادفع جزءاً اليوم وخذ السكوتر، وكمّل الباقي لاحقاً مع رسوم صغيرة مقابل مدة الانتظار.','Pas tout le budget maintenant ? Payez une partie aujourd’hui et repartez avec le scooter, le reste plus tard avec de petits frais pour la durée d’attente.','Don’t have the full amount? Pay part today and take the scooter home, then finish later with a small fee for the waiting time.'],
-ip0:['سعر السكوتر (دج)','Prix du scooter (DA)','Scooter price (DA)'],i10:['الدفعة الأولى اليوم','1re part aujourd’hui','First part today'],im0:['مدة الانتظار (أشهر)','Durée d’attente (mois)','Waiting time (months)'],iwa:['اطلب الدفع بدفعتين','Demander le paiement en 2 fois','Request 2-part payment'],
-ino:['أدخل سعر السكوتر لحساب الدفعتين','Saisissez le prix pour calculer les 2 parts','Enter the price to compute the 2 parts'],ino2:['الشروط النهائية تؤكَّد في المحل.','Conditions finales confirmées en boutique.','Final terms are confirmed in store.'],
-ip1:['الدفعة 1 · اليوم وتستلم السكوتر','Part 1 · aujourd’hui, vous repartez avec le scooter','Part 1 · today, you take the scooter'],ip2:['الدفعة 2','Part 2','Part 2'],ifee:['رسوم الانتظار','Frais d’attente','Waiting fee'],itot:['المجموع','Total','Total'],
-th:['تكلفة الرحلة بالبطارية','Coût du trajet en batterie','Trip cost in battery %'],tf0:['من','Départ','From'],tt0:['إلى','Arrivée','To'],tk0:['أو المسافة يدوياً (كم)','ou distance manuelle (km)','or distance in km'],tb0:['البطارية الآن','Batterie actuelle','Battery now'],tr0:['ذهاب وإياب','Aller-retour','Round trip'],tgo:['احسب الرحلة','Calculer le trajet','Calculate trip'],
-trd:['المسافة','Distance','Distance'],trok:['يكفي ✅ بأسلوب','Ça passe ✅ en style','Works ✅ in'],trlow:['البطارية لا تكفي ⚠️ اشحن أولاً','Batterie insuffisante ⚠️ chargez d’abord','Not enough battery ⚠️ charge first'],trerr:['تعذّر حساب المسافة. جرّب اسماً آخر أو أدخل الكيلومترات.','Distance introuvable. Essayez un autre nom ou saisissez les km.','Could not find the distance. Try another name or enter km.'],ow:['المالك','Propriétaire','Owner'],vf:['موثّق','Vérifié','Verified'],
-lb:['مجموعة البطارية الجاهزة','Batterie prête','Ready battery set'],lp:['قوة المحرك الجاهزة','Puissance prête','Ready motor power'],go:['تعرّف تلقائي','Détecter','Detect'],pr:['طباعة فيشة A4','Imprimer la fiche A4','Print A4 sheet'],nt:['القيم تقديرية، والمدى الحقيقي يتغير حسب الوزن والطريق والحرارة.','Valeurs estimées : l’autonomie réelle varie selon poids, route et température.','Estimates: real range varies with load, road and temperature.'],
-ok:['تم العثور على السكوتر ✅','Scooter trouvé ✅','Scooter found ✅'],no:['لم نجد هذا الرقم في قاعدة البيانات، أكمل البيانات يدوياً.','N° introuvable dans la base : complétez à la main.','Serial not found in the database: fill in manually.'],
-eco:['اقتصادية','Éco','Eco'],nor:['عادية','Normale','Normal'],agr:['عنيفة','Agressive','Aggressive'],de:['هادئة','Souple','Gentle'],dn:['يومية','Quotidien','Everyday'],da:['قوية','Pleine puissance','Full power'],
-mx:['أقصى مدى (عادية)','Autonomie max (normale)','Max range (normal)'],en:['الطاقة','Énergie','Energy'],ct:['الشحن','Charge','Charge'],bt:['البطارية والشاحن','Batterie & chargeur','Battery & charger'],
-ft:['فيشة السكوتر','Fiche scooter','Scooter sheet'],cl:['الزبون','Client','Customer'],sc:['السكوتر','Scooter','Scooter'],sr:['الرقم التسلسلي','N° de série','Serial no.'],dt:['التاريخ','Date','Date'],rg:['أقصى مدى حسب أسلوب القيادة','Autonomie max selon le style de conduite','Max range by driving style'],cn:['استهلاك','Conso.','Use'],ad:['MS Scooter · الشلف · 58 ولاية','MS Scooter · Chlef · 58 wilayas','MS Scooter · Chlef · 58 wilayas']};
-var tt=function(k){return T[k][lg()]},esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})},ic=function(n){return'<svg><use href="#tl-'+n+'"/></svg>'};
-/* ---- database lookup: searches the receipts/units data loaded by data.js (window.MS_*) ---- */
-var FULL_OWNER=false,ver=false,pend=false; /* FULL_OWNER=false shows only first name + initials (privacy); set true to show the full name */
-function own(v){v=String(v).trim();if(FULL_OWNER)return v;var p=v.split(/\s+/);return p.length>1?p[0]+' '+p.slice(1).map(function(x){return x.charAt(0)+'.'}).join(' '):v}
-var SKIP=/^MS_(SITE|CAT|WIL|TT|TESTI|PROOF)$/;
-function norm(s){return String(s==null?'':s).toUpperCase().replace(/[\s\-_]/g,'')}
-function walk(o,sn,d){if(!o||typeof o!=='object'||d>4)return null;var ks=Object.keys(o),i,v,r;
- for(i=0;i<ks.length;i++){v=o[ks[i]];if(norm(ks[i])===sn&&v&&typeof v==='object')return v;if((typeof v==='string'||typeof v==='number')&&norm(v)===sn)return o}
- for(i=0;i<ks.length;i++){v=o[ks[i]];if(v&&typeof v==='object'){r=walk(v,sn,d+1);if(r)return r}}return null}
-function find(sn){sn=norm(sn);if(sn.length<4)return null;var ks=Object.keys(window).filter(function(k){return/^MS_/.test(k)&&!SKIP.test(k)}),i,r;for(i=0;i<ks.length;i++){r=walk(window[ks[i]],sn,0);if(r)return r}return null}
-function pick(r,a){for(var i=0;i<a.length;i++){var v=r[a[i]];if(v!==undefined&&v!==null&&v!==''&&typeof v!=='object')return v}}
-var MAP={tl_mo:['model','modele','scooter','scooter_name','product','produit','article','m'],tl_nm:['client','customer','owner','client_name','buyer','nom','name'],tl_bv:['battery_v','bat_v','volt','voltage','bv'],tl_ah:['battery_ah','ah','capacity','cap'],tl_cv:['charger_v','cv'],tl_ca:['charger_a','ca'],tl_mw:['motor_w','power','watt','w']};
-function detect(){var sn=$('tl-sn').value.trim(),st=$('tl-st');ver=false;if(!sn){st.textContent='';draw();return}var r=find(sn);
- if(!r){st.className='tl-no';st.textContent=tt('no');draw();return}
- var mv=pick(r,MAP.tl_mo);if(mv!==undefined){$('tl-mo').value=mv;applyModel(true)}Object.keys(MAP).forEach(function(k){var v=pick(r,MAP[k]);if(v!==undefined)$(k.replace('_','-')).value=(k==='tl_nm'?own(v):v)});ver=true;pend=true;var o=$('tl-nm').value;st.className='tl-ok';st.textContent=tt('ok')+(o?' · '+tt('ow')+': '+o:'');draw()}
-/* ---- default sets per scooter (battery V/Ah, charger 5A) ---- */
-var MD={mimosport:{n:'NIU Mimo Sport',b:[[64,30]]},mimox:{n:'NIU Mimo X',b:[[60,30]]},x9:{n:'Scoozer X9',b:[[64,32]]},x10:{n:'Scoozer X10',b:[[64,32],[72,30]]},venti2:{n:'NIU Venti 2',b:[[48,25]]}},PW=[500,800,1000,1200,1500,2000],lastK='';
-function key(s){s=String(s).toLowerCase().replace(/[^a-z0-9]/g,'');return s.indexOf('mimosport')>=0?'mimosport':s.indexOf('mimox')>=0?'mimox':s.indexOf('x10')>=0?'x10':s.indexOf('x9')>=0?'x9':s.indexOf('venti2')>=0?'venti2':''}
-function setBat(b){$('tl-bv').value=b[0];$('tl-ah').value=b[1];$('tl-cv').value=b[0];$('tl-ca').value=5}
-function applyModel(force){var k=key($('tl-mo').value),c=MD[k],ch=force||k!==lastK;if(c&&ch)setBat(c.b[0]);if(ch)syncPrice();lastK=k}
-function chips(){var k=key($('tl-mo').value),c=MD[k],V=+$('tl-bv').value,A=+$('tl-ah').value,mw=+$('tl-mw').value,h='';
- Object.keys(MD).forEach(function(x){h+='<button type="button" data-m="'+x+'"'+(x===k?' class="on"':'')+'>'+MD[x].n+'</button>'});$('tl-mc').innerHTML=h;
- $('tl-bo').innerHTML=c?c.b.map(function(b,i){return'<button type="button" data-b="'+i+'"'+(b[0]===V&&b[1]===A?' class="on"':'')+'>'+b[0]+'V · '+b[1]+'Ah</button>'}).join(''):'';
- $('tl-bo').parentNode.style.display=c?'':'none';
- $('tl-pw').innerHTML=PW.map(function(w){return'<button type="button" data-w="'+w+'"'+(w===mw?' class="on"':'')+'>'+w+' W</button>'}).join('')}
-$('tl-mc').onclick=function(e){var b=e.target.closest('button');if(!b)return;$('tl-mo').value=MD[b.dataset.m].n;applyModel(true);draw()};
-$('tl-bo').onclick=function(e){var b=e.target.closest('button'),c=MD[key($('tl-mo').value)];if(!b||!c)return;setBat(c.b[+b.dataset.b]);draw()};
-$('tl-pw').onclick=function(e){var b=e.target.closest('button');if(!b)return;$('tl-mw').value=b.dataset.w;draw()};
-$('tl-mo').addEventListener('input',function(){applyModel();syncPrice();draw()});
-function stamp(id,cls,an){return'<div class="'+cls+(an?' on':' on st')+'" aria-label="'+tt('vf')+'"><i></i><svg viewBox="0 0 120 120" width="100%" height="100%"><defs><path id="'+id+'" d="M16 60a44 44 0 1 1 88 0a44 44 0 1 1-88 0"/></defs><circle cx="60" cy="60" r="56" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="60" cy="60" r="33" fill="none" stroke="currentColor" stroke-width="1.5"/><text font-size="10.5" font-weight="800" fill="currentColor"><textPath href="#'+id+'" textLength="268" lengthAdjust="spacing">MS SCOOTER · CHLEF · VERIFIED ·</textPath></text><path d="M42 61l12 12 24-26" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>'}
-/* ---- result ---- */
-var whkm=function(v){return 11+0.0105*v*v};
-function calc(){var V=+$('tl-bv').value||0,A=+$('tl-ah').value||0,cv=+$('tl-cv').value||0,ca=+$('tl-ca').value||0,mw=+$('tl-mw').value||0,wh=V*A,cw=cv*ca;
- return{V:V,A:A,cv:cv,ca:ca,mw:mw,wh:wh,ct:cw?wh*1.1/cw:0,nm:$('tl-nm').value.trim(),sn:$('tl-sn').value.trim(),mo:$('tl-mo').value.trim(),
- M:(function(tp){return[['eco',Math.round(tp*.4),'de','#16a34a'],['nor',Math.round(tp*.65),'dn','#2563eb'],['agr',Math.round(tp),'da','#dc2626']]})(mw?Math.min(70,Math.max(30,25+mw*.02)):65).map(function(x){var c=whkm(x[1]);return{i:x[0],s:x[1],d:x[2],col:x[3],wk:c,km:wh*.9/c}})}}
-function fh(h){return h?(h<1?Math.round(h*60)+' min':h.toFixed(1)+' h'):'—'}
-function draw(){chips();var c=calc(),M=c.M,mx=M[0].km||1,an=pend;pend=false;
- $('tl-out').innerHTML='<div class="tl-bn"><div class="tl-p">'+(ver?stamp('tl-ar1','tl-stamp',an):'')+'<div><span class="tl-pill" dir="ltr">'+esc(c.sn||tt('sc'))+'</span>'+(ver&&c.nm?'<div class="tl-own">'+ic('usr')+tt('ow')+': '+esc(c.nm)+'</div>':'')+'<div class="tl-big" dir="ltr">'+Math.round(M[1].km)+' <i>km</i></div><p>'+tt('mx')+' · '+esc(c.mo||'—')+(c.nm?' · '+esc(c.nm):'')+'</p>'+short(c)+'</div><div class="tl-md">'+M.map(function(m){return'<div>'+ic(m.i)+'<span>'+tt(m.i)+'</span><b dir="ltr">'+Math.round(m.km)+' km</b></div>'}).join('')+'</div></div>'
- +'<div class="tl-c tl-a"><div><small>'+tt('en')+'</small><strong dir="ltr">'+Math.round(c.wh)+' Wh</strong></div><div class="tl-bars" dir="ltr">'+M.map(function(m){return'<span style="height:'+Math.max(12,Math.round(m.km/mx*100))+'%;background:'+m.col+'"></span>'}).join('')+'</div></div>'
- +'<div class="tl-c tl-b"><strong dir="ltr">'+fh(c.ct)+'</strong><small>'+tt('ct')+'</small></div>'
- +'<div class="tl-c tl-d"><span class="tl-ic">'+ic('bat')+'</span><div><small>'+tt('bt')+'</small><strong dir="ltr">'+c.V+'V · '+c.A+'Ah · '+c.cv+'V/'+c.ca+'A</strong></div></div></div>';
- var d=new Date().toLocaleDateString(['ar-DZ','fr-FR','en-GB'][lg()]),rows=[['bolt',tt('en'),Math.round(c.wh)+' Wh'],['bat',tt('l4').split(' (')[0],c.V+' V · '+c.A+' Ah'],['chg',tt('l6').split(' (')[0],c.cv+' V · '+c.ca+' A'],['clk',tt('ct'),fh(c.ct)]];
- var sh=$('tl-sheet');if(!sh){sh=document.createElement('div');sh.id='tl-sheet';document.body.appendChild(sh)}sh.dir=H.dir;
- sh.innerHTML=(ver?stamp('tl-ar2','ts-st',false):'')+'<div class="ts-t"><div><h2>'+tt('ft')+'</h2><span style="color:#666">'+esc(c.mo||'—')+(c.mw?' · '+c.mw+' W':'')+'</span></div><div><img src="logo.webp" alt="MS Scooter" onerror="this.style.display=\'none\'"><small>'+tt('dt')+' : '+d+'</small></div></div>'
- +'<div class="ts-i"><div><small>'+tt('cl')+'</small><b>'+esc(c.nm||'—')+'</b></div><div><small>'+tt('sr')+'</small><b dir="ltr">'+esc(c.sn||'—')+'</b></div><div style="grid-column:1/-1;display:flex;gap:12px;align-items:center"><svg style="width:34px;height:34px;color:#dc2626"><use href="#tl-sco"/></svg><div><small>'+tt('sc')+'</small><b>'+esc(c.mo||'—')+'</b></div></div></div>'
- +'<div class="ts-s">'+rows.map(function(r){return'<div>'+ic(r[0])+'<b dir="ltr">'+esc(r[2])+'</b><small>'+r[1]+'</small></div>'}).join('')+'</div>'
- +'<h3 style="margin:4px 0 0;font-size:16px">'+tt('rg')+'</h3>'+M.map(function(m){return'<div class="ts-m"><div style="color:'+m.col+'">'+ic(m.i)+'</div><div><strong style="font-size:18px">'+tt(m.i)+'</strong> <span style="color:#666" dir="ltr">· ~'+m.s+' km/h</span><small>'+tt(m.d)+' · '+tt('cn')+' ≈ '+Math.round(m.wk)+' Wh/km</small><div class="ts-br"><span style="width:'+Math.max(6,Math.round(m.km/mx*100))+'%;background:'+m.col+'"></span></div></div><div class="k" dir="ltr">'+Math.round(m.km)+' <i>km</i></div></div>'}).join('')
- +'<div class="ts-th">'+tt('thx').replace('{n}',(c.nm||'').split(/\s+/)[0]).replace(/\s{2,}/g,' ')+'</div><div class="ts-f"><span>'+tt('nt')+'</span><span>'+tt('ad')+'</span></div>';inst();if(lastD)tripShow(lastD)}
-/* ---- expert advisor message, WhatsApp, trust band, 2-part payment ---- */
-var INST_SOON=true; /* set false to open the 2-part payment card and remove the yellow band */
-(function(){var c=$('tl-ic');if(!INST_SOON){c.classList.remove('tl-soon');c.querySelector('.tl-band').remove();return}[].forEach.call(c.children,function(e){if(!e.classList.contains('tl-band'))e.setAttribute('inert','')})})();
-var FEE=3; /* % of the remaining amount, per month of waiting: change here */
-var S0=window.MS_SITE||{};function waN(){var n=String(S0.whatsapp||'791977957').replace(/\D/g,'');if(n[0]==='0')n='213'+n.slice(1);return n}
-function wl(t){return'https://wa.me/'+waN()+'?text='+encodeURIComponent(t)}
-function L3(a,b,c){return[a,b,c][lg()]}
-function short(c){if(!c.wh)return'';var n=(c.nm||'').split(/\s+/)[0],M=c.M,a=Math.round(M[0].km),b=Math.round(M[1].km),
- t=L3((n?'السلام عليكم '+n+'، ':'')+'شكراً لثقتك في MS Scooter. سكوترك يقطع حتى ~'+a+' كم بقيادة اقتصادية و~'+b+' كم بقيادة عادية.',(n?'Bonjour '+n+', ':'')+'merci de votre confiance en MS Scooter. Votre scooter peut aller jusqu’à ~'+a+' km en éco et ~'+b+' km en usage normal.',(n?'Hello '+n+', ':'')+'thank you for trusting MS Scooter. Your scooter can reach ~'+a+' km in eco and ~'+b+' km in normal use.'),
- u=wl(L3('السلام عليكم، أنا '+(n||'')+(c.sn?' · '+c.sn:''),'Bonjour, je suis '+(n||'')+(c.sn?' · '+c.sn:''),'Hello, I am '+(n||'')+(c.sn?' · '+c.sn:'')));
- return'<p class="tl-msg">'+esc(t)+'</p><a class="tl-wb" href="'+u+'" target="_blank" rel="noopener">✉️ '+tt('lm')+'</a>'}
-function norm2(x){return norm(x)}
-function catPrice(){var m=norm2($('tl-mo').value),CAT=window.MS_CAT||[],best=0;if(m.length<3)return 0;CAT.forEach(function(c){var n=norm2((c.b||'')+(c.m||''));if(n&&(n.indexOf(m)>=0||m.indexOf(n)>=0)){var p=(c.pk||[]).reduce(function(a,p){return p.p>0&&(a==0||p.p<a)?+p.p:a},0);if(p&&(!best||p<best))best=p}});return best}
-function syncPrice(){var p=catPrice();if(p){$('tl-ip').value=p;if(typeof inst==='function')inst()}}
-function money(x){return Math.round(x).toLocaleString('fr-FR')+' DA'}
-function inst(){var P=+$('tl-ip').value||0,p1=+$('tl-i1').value,mo=+$('tl-im').value,out=$('tl-ires'),a=$('tl-iwa');
- if(!P){out.innerHTML='<div>'+tt('ino')+'</div>';a.style.display='none';return}
- var rest=P*(1-p1/100),fee=rest*FEE/100*mo,part1=P*p1/100,part2=rest+fee,tot=P+fee,c=calc();
- out.innerHTML='<div><span>'+ic('bolt')+'</span><span>'+tt('ip1')+'</span><b dir="ltr">'+money(part1)+'</b></div><div><span>'+ic('clk')+'</span><span>'+tt('ip2')+' · '+mo+' '+L3('شهر','mois','mo')+'<small>'+tt('ifee')+' +'+money(fee)+' ('+FEE+'% / '+L3('شهر','mois','mo')+')</small></span><b dir="ltr">'+money(part2)+'</b></div><div><span>'+ic('ok')+'</span><span>'+tt('itot')+'<small dir="ltr">'+money(P)+' + '+money(fee)+'</small></span><b dir="ltr">'+money(tot)+'</b></div>';
- var n=(c.nm||'').split(/\s+/)[0];a.style.display='';a.href=wl(L3('السلام عليكم، حبيت نطلب '+(c.mo||'سكوتر')+' بدفعتين: '+money(part1)+' اليوم و'+money(part2)+' بعد '+mo+' شهر.'+(n?' الاسم: '+n:'')+(c.sn?' · '+c.sn:''),'Bonjour, je souhaite '+(c.mo||'un scooter')+' en 2 parties : '+money(part1)+' aujourd’hui et '+money(part2)+' dans '+mo+' mois.'+(n?' Nom : '+n:'')+(c.sn?' · '+c.sn:''),'Hello, I would like '+(c.mo||'a scooter')+' in 2 parts: '+money(part1)+' today and '+money(part2)+' in '+mo+' month(s).'+(n?' Name: '+n:'')+(c.sn?' · '+c.sn:'')))}
-['tl-ip','tl-i1','tl-im'].forEach(function(i){$(i).addEventListener('input',inst);$(i).addEventListener('change',inst)});
-/* ---- trip cost in battery % ---- */
-var lastD=0,fromLL=null;
-function geo(q){return fetch('https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1&q='+encodeURIComponent(q)).then(function(r){return r.json()}).then(function(a){if(!a[0])throw 0;return[+a[0].lat,+a[0].lon]})}
-function tripShow(d){lastD=d;var c=calc(),now=+$('tl-tb').value,rt=$('tl-tr').checked,tot=rt?d*2:d,ok=null,h='<div><span>'+ic('sco')+'</span><span>'+tt('trd')+'</span><b dir="ltr">'+d.toFixed(1)+' km'+(rt?' × 2 = '+tot.toFixed(1)+' km':'')+'</b></div>';
- if(!c.wh){$('tl-tres').innerHTML=h;return}
- c.M.slice().reverse().forEach(function(m){var used=tot*m.wk/c.wh*100,left=now-used;if(ok===null&&left>=10)ok=m;h+='<div style="color:'+(left>=10?'inherit':'var(--red)')+'"><span style="color:'+m.col+'">'+ic(m.i)+'</span><span>'+tt(m.i)+'<small dir="ltr">~'+m.s+' km/h · '+fh(tot/m.s)+'</small></span><b dir="ltr">−'+used.toFixed(1)+'%<small>→ '+Math.max(0,left).toFixed(0)+'%</small></b></div>'});
- h+='<div style="background:'+(ok?'#16a34a22':'#dc262622')+'">'+(ok?tt('trok')+' '+tt(ok.i):tt('trlow'))+'</div>';$('tl-tres').innerHTML=h}
-function trip(){var km=+$('tl-tk').value,out=$('tl-tres');if(km>0)return tripShow(km);if(!$('tl-tt').value.trim()||(!fromLL&&!$('tl-tf').value.trim())){out.textContent=tt('trerr');return}out.textContent='…';
- Promise.all([fromLL?Promise.resolve(fromLL):geo($('tl-tf').value),geo($('tl-tt').value)]).then(function(p){return fetch('https://router.project-osrm.org/route/v1/driving/'+p[0][1]+','+p[0][0]+';'+p[1][1]+','+p[1][0]+'?overview=false').then(function(r){return r.json()})}).then(function(j){if(!j.routes||!j.routes[0])throw 0;tripShow(j.routes[0].distance/1000)}).catch(function(){out.textContent=tt('trerr')})}
-$('tl-tgo').onclick=trip;$('tl-tr').onchange=function(){if(lastD)tripShow(lastD)};$('tl-tb').oninput=function(){$('tl-tbv').textContent=this.value;if(lastD)tripShow(lastD)};$('tl-tf').addEventListener('input',function(){fromLL=null});
-$('tl-tm').onclick=function(){if(!navigator.geolocation)return;navigator.geolocation.getCurrentPosition(function(p){fromLL=[p.coords.latitude,p.coords.longitude];$('tl-tf').value='📍'},function(){})};
-function ui(){['ey','h','p','l1','l2','l3','l4','l5','l6','l7','l8','lb','lp','go','pr','nt','th','tf0','tt0','tk0','tb0','tr0','tgo','ad0','msl','msb','ih','ihp','ip0','i10','im0','iwa','ino2'].forEach(function(k){var e=$('tl-'+(k==='go'||k==='pr'?k:k));if(e)e.textContent=tt(k)});draw()}
-['tl-nm','tl-mo','tl-bv','tl-ah','tl-cv','tl-ca','tl-mw'].forEach(function(i){$(i).addEventListener('input',draw)});
-$('tl-go').onclick=detect;$('tl-sn').addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();detect()}});$('tl-sn').addEventListener('change',detect);var dbt;$('tl-sn').addEventListener('input',function(){ver=false;clearTimeout(dbt);if($('tl-sn').value.trim().length>=4)dbt=setTimeout(detect,450);else{$('tl-st').textContent='';draw()}});
-$('tl-pr').onclick=function(){draw();document.body.classList.add('tl-pr');window.print()};addEventListener('afterprint',function(){document.body.classList.remove('tl-pr')});
-new MutationObserver(ui).observe(H,{attributes:true,attributeFilter:['lang']});
-var m=location.search.match(/[?&]sn=([^&]+)/);if(m)$('tl-sn').value=decodeURIComponent(m[1]);
-function boot(){ui();if($('tl-sn').value)detect()}if(document.readyState==='complete')boot();else addEventListener('load',boot);
-})();
 </script>
 <script>(function(){var sel='.ms-lookup,#tools .card,.bat .card,.tl-c,.ptc',f=0;
 function mark(){document.querySelectorAll(sel).forEach(function(e){e.classList.add('sp')})}
@@ -2103,7 +2031,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     stamps += '<div class="pst w2" style="--r:' + (rot('e').replace('deg', '') / 2) + 'deg;--k:#1f2937;width:100%"><div class="pst-r dash"><small>' + esc(L.veh) + ' · VEHICLE</small>' +
       '<div class="row"><span>' + esc(L.brand) + '</span><span>' + esc(e.b) + '</span></div><div class="row"><span>' + esc(L.model) + '</span><span>' + esc(e.m) + (e.v ? ' · VIP' : '') + '</span></div>' +
       (e.c ? '<div class="row"><span>' + esc(L.color) + '</span><span>' + esc(e.c) + '</span></div>' : '') + '<div class="row"><span>' + esc(L.ser) + '</span><span>' + esc(e.s) + '</span></div>' + (e.k ? '<div class="row"><span>' + esc(L.km) + '</span><span>' + esc(e.k) + ' km</span></div>' : '') + '</div></div>';
-    stamps += '<div class="pst" style="--r:' + rot('f') + ';--k:#7c3aed"><div class="pst-logo"><img src="brand-' + esc(slug(e.b)) + '.webp" alt="" onerror="this.parentNode.innerHTML=\'<span>' + esc((e.b || '?').charAt(0).toUpperCase()) + '</span>\'"></div></div>';
+    /* picture stamp (brand logo) removed from the visa page */
     if (e.v) stamps += '<div class="pst" style="--r:' + rot('g') + ';--k:#b45309"><div class="pst-big">★ VIP ★</div></div>';
     var page2 = '<div class="msp-pp msp-visa"><div class="msp-ph"><b>' + esc(L.p2t) + '</b><small>' + esc(L.sub) + '</small></div><div class="msp-st">' + stamps + '</div>' +
       '<div class="msp-vn"><span>' + esc(L.visa) + ' ' + esc(e.r || e.s) + '</span>' + barcode(e.s) + '</div></div>';
@@ -2206,6 +2134,188 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   window.MSPassport = { render: render, find: find, lang: lang };
 })();
 
+</script>
+<!-- ===== Weekly offer popup: shows 5s after clicking "See scooter prices" ===== -->
+<style>
+#pp{position:fixed;inset:0;z-index:900;display:none;align-items:center;justify-content:center;padding:14px;background:rgba(9,9,11,.66);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+#pp.on{display:flex;animation:ppf .25s ease both}
+.ppc{position:relative;width:min(100%,470px);max-height:calc(100vh - 28px);max-height:calc(100dvh - 28px);overflow:auto;background:var(--cd);color:var(--ink);border:1px solid var(--bd);border-radius:24px;padding:26px 20px 18px;text-align:center;box-shadow:0 30px 90px rgba(0,0,0,.5);animation:ppu .5s cubic-bezier(.22,1,.36,1) both}
+.ppc:before{content:'';position:absolute;inset:0 0 auto;height:6px;border-radius:24px 24px 0 0;background:linear-gradient(90deg,var(--red),#f97316,var(--red))}
+.ppx{position:absolute;top:12px;inset-inline-end:12px;width:38px;height:38px;border-radius:12px;border:1px solid var(--bd);background:var(--mt);color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.ppx svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
+.ppb{display:inline-flex;align-items:center;gap:8px;background:var(--red);color:#fff;font-weight:900;font-size:13px;padding:6px 14px;border-radius:99px}
+.ppb i{width:8px;height:8px;border-radius:50%;background:#fff;animation:ppp 1.2s infinite}
+.ppc h2{font-size:clamp(22px,6vw,27px);line-height:1.25;margin:14px 0 6px;font-weight:900}
+.pps{color:var(--mu);font-size:15px;margin:0 0 14px;font-weight:600}
+.ppo{position:relative;border:2px solid var(--bd);border-radius:18px;padding:16px 14px 12px;background:var(--mt);text-align:start}
+.ppo.a{border-color:var(--red);background:color-mix(in srgb,var(--red) 8%,var(--cd))}
+.ppo b{display:block;font-size:19px;font-weight:900;margin-bottom:3px}
+.ppo span{display:block;color:var(--mu);font-size:14px;font-weight:600;line-height:1.5}
+.ppo em{display:inline-block;margin-top:8px;font-style:normal;font-weight:900;font-size:13px;color:#fff;background:#16a34a;border-radius:8px;padding:3px 10px}
+.ppt{position:absolute;top:-11px;inset-inline-end:14px;background:#f97316;color:#fff;font-size:12px;font-weight:900;border-radius:99px;padding:3px 11px}
+.ppk{margin:6px 0;font-weight:800;color:var(--mu);font-size:14px}.ppgs{display:grid;gap:10px}.ppg{display:flex;gap:12px;align-items:center;cursor:pointer;padding:14px}.ppg input{width:24px;height:24px;flex:none;accent-color:#dc2626}.ppg:not(.on){opacity:.6;border-color:var(--bd);background:var(--mt)}.ppg.on{border-color:var(--red);background:color-mix(in srgb,var(--red) 8%,var(--cd))}.ppg b{font-size:17px}.ppsv{text-align:center}.ppsv em{display:inline-block;font-style:normal;font-weight:900;font-size:14px;color:#fff;background:#16a34a;border-radius:8px;padding:4px 12px}
+.ppor{display:flex;align-items:center;gap:10px;margin:8px 0;color:var(--mu);font-weight:900;font-size:13px}
+.ppor:before,.ppor:after{content:'';flex:1;height:1px;background:var(--bd)}
+.ppcd{margin:14px 0 4px;color:var(--mu);font-size:13px;font-weight:800}
+.ppcn{display:flex;justify-content:center;gap:8px;direction:ltr;margin-bottom:12px}
+.ppcn div{min-width:58px;padding:7px 4px;border-radius:12px;background:var(--ink);color:var(--bg);font-weight:900;font-size:21px;line-height:1.1;font-variant-numeric:tabular-nums}
+.ppcn small{display:block;font-size:10px;font-weight:700;opacity:.75;margin-top:2px}
+.ppp{display:flex;align-items:center;justify-content:center;gap:10px;margin:2px 0 14px;font-size:14px;font-weight:800}
+.ppav{display:flex;direction:ltr}
+.ppav i{width:28px;height:28px;border-radius:50%;border:2px solid var(--cd);margin-inline-start:-8px;display:grid;place-items:center;font-style:normal;font-size:11px;font-weight:900;color:#fff}
+.ppav i:first-child{margin-inline-start:0}
+.ppp b{color:var(--red)}
+.ppc .btn{animation:ppg 1.8s infinite}
+.ppw{display:block;margin-top:10px;font-weight:800;font-size:14px;color:var(--ink)}
+.ppn{display:block;margin:8px auto 0;background:none;border:0;color:var(--mu);font-size:13px;font-weight:700;cursor:pointer;text-decoration:underline;padding:6px}
+@keyframes ppf{from{opacity:0}to{opacity:1}}
+@keyframes ppu{from{opacity:0;transform:translateY(24px) scale(.94)}to{opacity:1;transform:none}}
+@keyframes ppp{50%{opacity:.25}}
+@keyframes ppg{0%,100%{box-shadow:0 0 0 0 rgba(220,38,38,.5)}50%{box-shadow:0 0 0 10px rgba(220,38,38,0)}}
+@media (prefers-reduced-motion:reduce){#pp.on,.ppc,.ppb i,.ppc .btn{animation:none}}
+</style>
+<div id="pp" role="dialog" aria-modal="true" aria-labelledby="pph" hidden><div class="ppc" id="ppc"></div></div>
+<script>
+(function(){
+/* Edit these numbers to match reality (see note in chat). */
+var C={gifts:[{ar:'خوذة',fr:'Casque',en:'Helmet',v:5000},{ar:'كاغول',fr:'Cagoule',en:'Cagoule',v:2000},{ar:'خصم 3000 دج',fr:'Remise de 3 000 DA',en:'3,000 DA discount',v:3000,k:'d'}],claimed:47,popular:'A',delay:5000,repeatFirst:4,repeatNext:10,enabled:true};
+var U=window.MS_PROMO||{};for(var k in U)if(k!=='texts')C[k]=U[k];
+var D=document,H=D.documentElement,B=D.body,LI={ar:0,fr:1,en:2};
+var T={
+bd:['🔥 عرض حصري · هذا الأسبوع فقط','🔥 Offre exclusive · Cette semaine seulement','🔥 Exclusive offer · This week only'],
+h:['هديتك جاهزة مع أي سكوتر!','Votre cadeau vous attend avec n’importe quel scooter !','Your gift is waiting with any scooter!'],
+s:['اطلب أي سكوتر هذا الأسبوع واختر:','Commandez un scooter cette semaine et choisissez :','Order any scooter this week and choose:'],
+at:['خوذة + كاغول مجاناً','Casque + cagoule offerts','Free helmet + cagoule'],
+ad:['خوذة بقيمة 5000 دج + كاغول بقيمة 2000 دج','Casque de 5 000 DA + cagoule de 2 000 DA','Helmet worth 5,000 DA + cagoule worth 2,000 DA'],
+av:['وفّر 7000 دج','Économisez 7 000 DA','You save 7,000 DA'],
+or:['أو','ou','or'],
+bt:['خصم 3000 دج','Remise de 3 000 DA','3,000 DA discount'],
+bdd:['على أي سكوتر في المتجر','sur n’importe quel scooter du magasin','on any scooter in the store'],
+pop:['الأكثر اختياراً','Le plus choisi','Most chosen'],
+cd:['ينتهي العرض خلال','L’offre se termine dans','Offer ends in'],
+u:[['يوم','ساعة','دقيقة','ثانية'],['j','h','min','s'],['days','hrs','min','sec']],
+pr:['انضم إلى <b>{n}</b> عميل استفادوا من العرض هذا الأسبوع','Rejoignez <b>{n}</b> clients qui en ont profité cette semaine','Join <b>{n}</b> customers who claimed this offer this week'],
+cta:['اطلب الآن أي سكوتر','Commander un scooter maintenant','Order any scooter now'],
+wa:['أو اطلب عبر واتساب','ou commander sur WhatsApp','or order on WhatsApp'],
+no:['لاحقاً','Plus tard','Later'],
+msg:['مرحباً، أريد الاستفادة من عرض الأسبوع على سكوتر. اخترت:','Bonjour, je veux profiter de l’offre de la semaine sur un scooter. J’ai choisi :','Hi, I want the weekly offer on a scooter. I chose:'],
+pick:['اختر هدية واحدة:','Choisissez un seul cadeau :','Choose one gift:'],
+sv:['وفّر %s دج','Économisez %s DA','You save %s DA']
+};
+if(U.texts)for(var tk in U.texts)if(T[tk]&&Array.isArray(U.texts[tk]))T[tk]=U.texts[tk];
+function L(){return LI[H.lang]||0}
+function t(k){return T[k][L()]}
+function waN(){var n=String((window.MS_SITE||{}).whatsapp||'791977957').replace(/\D/g,'');if(n[0]==='0')n='213'+n.slice(1);return n}
+function endWeek(){var n=new Date(),d=n.getDay();return new Date(n.getFullYear(),n.getMonth(),n.getDate()+((7-d)%7),23,59,59).getTime()}
+var pp=D.getElementById('pp'),box=D.getElementById('ppc'),iv=0,tm=0,open=false,last=null,started=false,done=false,laterCount=0;
+try{done=sessionStorage.getItem('ms-pp-done')==='1'}catch(e){}
+function esc(x){return String(x==null?'':x).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function fv(v){return String(Math.round(+v||0)).replace(/\B(?=(\d{3})+(?!\d))/g,' ')+(L()===0?' دج':' DA')}
+function chosen(){var r=[];D.querySelectorAll('#ppgs input:checked').forEach(function(c){var g=GF[+c.dataset.i];if(g)r.push(g)});return r}
+function upd(){var c=chosen(),tot=c.reduce(function(a,g){return a+(+g.v||0)},0),el=D.getElementById('ppsv');if(el)el.innerHTML=tot?'<em>'+t('sv').replace('%s',String(Math.round(tot)).replace(/\B(?=(\d{3})+(?!\d))/g,' '))+'</em>':'';var w=D.getElementById('ppwa');if(w)w.href='https://wa.me/'+waN()+'?text='+encodeURIComponent(t('msg')+' '+(c.map(function(g){return g[L()]||g.fr||g.ar}).join(' + ')||'—'))}
+function pad(v){return v<10?'0'+v:''+v}
+function tick(){var s=Math.max(0,Math.floor((endWeek()-Date.now())/1000)),u=t('u'),v=[Math.floor(s/86400),Math.floor(s%86400/3600),Math.floor(s%3600/60),s%60];
+var el=D.getElementById('ppcn');if(!el)return;el.innerHTML=v.map(function(x,i){return'<div>'+pad(x)+'<small>'+u[i]+'</small></div>'}).join('')}
+var GF=[];
+function render(){
+GF=(Array.isArray(C.gifts)&&C.gifts.length?C.gifts:[]);var A=C.popular==='A',cols=['#dc2626','#f97316','#2563eb','#16a34a'],ini=['M','Y','A','S'];
+box.innerHTML='<button type="button" class="ppx" id="ppx" aria-label="×"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>'
++'<span class="ppb"><i></i>'+t('bd')+'</span>'
++'<h2 id="pph">'+t('h')+'</h2><p class="pps">'+t('s')+'</p>'
++'<p class="ppk">'+t('pick')+'</p><div class="ppgs" id="ppgs">'+GF.map(function(g,i){return'<label class="ppo ppg'+(i===0?' on':'')+'"><input type="radio" name="ppgift" '+(i===0?'checked ':'')+'data-i="'+i+'"><div>'+((A&&i===0)||(!A&&i===GF.length-1)?'<span class="ppt">'+t('pop')+'</span>':'')+'<b>'+(g.k==='d'?'💸 ':'🎁 ')+esc(g[L()]||g.fr||g.ar||'')+'</b>'+(+g.v?'<span>'+fv(g.v)+'</span>':'')+'</div></label>'}).join('')+'<div class="ppsv" id="ppsv"></div></div>'
++'<div class="ppcd">⏳ '+t('cd')+'</div><div class="ppcn" id="ppcn"></div>'
++'<div class="ppp"><div class="ppav">'+cols.map(function(c,i){return'<i style="background:'+c+'">'+ini[i]+'</i>'}).join('')+'</div><span>'+t('pr').replace('{n}',C.claimed)+'</span></div>'
++'<a class="btn lg blk" id="ppgo" href="#store">'+t('cta')+' →</a>'
++'<a class="ppw" id="ppwa" target="_blank" rel="noopener" href="https://wa.me/'+waN()+'?text='+encodeURIComponent(t('msg'))+'">'+t('wa')+'</a>'
++'<button type="button" class="ppn" id="ppno">'+t('no')+'</button>';
+D.getElementById('ppx').onclick=D.getElementById('ppno').onclick=function(){close(true)};
+D.getElementById('ppgo').onclick=D.getElementById('ppwa').onclick=convert;
+D.querySelectorAll('#ppgs input').forEach(function(c){c.onchange=function(){D.querySelectorAll('#ppgs .ppg').forEach(function(l){l.classList.toggle('on',l.querySelector('input').checked)});upd()}});upd();tick()}
+function show(){tm=0;if(open||done||!C.enabled)return;
+if(B.classList.contains('cfl')){tm=setTimeout(show,2000);return}
+last=D.activeElement;render();pp.hidden=false;pp.classList.add('on');open=true;H.style.overflow='hidden';
+iv=setInterval(tick,1000);setTimeout(function(){var g=D.getElementById('ppgo');if(g)g.focus()},60)}
+function close(retry){if(!open)return;open=false;pp.classList.remove('on');pp.hidden=true;H.style.overflow='';clearInterval(iv);
+if(last&&last.focus&&last.id!=='hwa')try{last.focus()}catch(e){}
+if(retry&&!done){var sec=(laterCount++%2===0)?C.repeatFirst:C.repeatNext;tm=setTimeout(show,Math.max(1000,Math.min(60000,(+sec||4)*1000)))}}
+function convert(){done=true;clearTimeout(tm);try{sessionStorage.setItem('ms-pp-done','1')}catch(e){}close(false)}
+pp.addEventListener('click',function(e){if(e.target===pp)close(true)});
+D.addEventListener('keydown',function(e){if(!open)return;if(e.key==='Escape')close(true);
+if(e.key==='Tab'){var f=[].slice.call(box.querySelectorAll('button,a[href]'));if(!f.length)return;var a=f[0],z=f[f.length-1];
+if(e.shiftKey&&D.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&D.activeElement===z){e.preventDefault();a.focus()}}});
+new MutationObserver(function(){if(open)render()}).observe(H,{attributes:true,attributeFilter:['lang']});
+var h=D.getElementById('hwa');
+if(h)h.addEventListener('click',function(){if(done||started||tm||!C.enabled)return;started=true;tm=setTimeout(show,C.delay)});
+})();
+</script>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},H=document.documentElement,LI={ar:0,fr:1,en:2},lg=function(){return LI[H.lang]||0};
+var N=6,cur='';
+var T={
+ey:['بطاقة الوفاء','Carte de fidélité','Loyalty card'],
+h:['كل شراء = طابع · 6 طوابع = 50٪ على قطع الغيار','Chaque achat = 1 tampon · 6 tampons = −50 % sur les pièces','Every purchase = 1 stamp · 6 stamps = 50% off parts'],
+p:['اكتب الرقم التسلسلي لسكوترك لترى بطاقتك وما تم إصلاحه.','Saisissez le n° de série de votre scooter pour voir votre carte et ce qui a été réparé.','Enter your scooter serial number to see your card and what was repaired.'],
+l:['الرقم التسلسلي','N° de série','Serial number'],
+go:['عرض بطاقتي','Voir ma carte','Show my card'],
+ph:['اكتب الرقم التسلسلي','Saisissez votre n° de série','Enter your serial number'],
+hw:['يُضاف طابع MS Scooter عند كل شراء أو إصلاح.','Un tampon MS Scooter est ajouté à chaque achat ou réparation.','An MS Scooter stamp is added with every purchase or repair.'],
+nf:['الرقم التسلسلي غير موجود','N° de série introuvable','Serial number not found'],
+nfp:['تأكد من الرقم المكتوب على الوصل أو على إطار السكوتر.','Vérifiez le numéro sur votre reçu ou sur le cadre du scooter.','Check the number on your receipt or on the scooter frame.'],
+ct:['بطاقة وفاء MS Scooter','Carte fidélité MS Scooter','MS Scooter loyalty card'],
+cnt:['%s من 6 طوابع','%s tampons sur 6','%s of 6 stamps'],
+left:['بقي %s للحصول على 50٪ على القطع','Encore %s pour −50 % sur les pièces','%s more for 50% off parts'],
+fulp:['بطاقتك مكتملة ! 🎉','Carte complète ! 🎉','Card complete! 🎉'],
+fulp2:['استفد من تخفيض 50٪ على قطع الغيار.','Profitez de −50 % sur les pièces.','Enjoy 50% off parts.'],
+use:['فعّل تخفيضي 50٪','Activer ma remise −50 %','Activate my 50% discount'],
+on:['التخفيض مفعّل ✓','Remise activée ✓','Discount active ✓'],
+used:['تم استعمال %s مكافأة سابقاً','%s récompense(s) déjà utilisée(s)','%s reward(s) already used'],
+rt:['ما تم إصلاحه','Ce qui a été réparé','What was repaired'],
+rn:['لا توجد إصلاحات مسجّلة لهذا السكوتر.','Aucune réparation enregistrée pour ce scooter.','No repairs recorded for this scooter.'],
+rep:['إصلاح','Réparation','Repair'],dv:['عرض سعر','Devis','Quote'],fc:['فاتورة','Facture','Invoice'],pd:['مدفوعة ✓','Payée ✓','Paid ✓'],ac:['مقبول ✓','Accepté ✓','Accepted ✓'],gar:['ضمان','Garantie','Warranty'],tot:['المجموع','Total','Total'],
+pp:['فتح جواز السكوتر (التفاصيل الكاملة)','Ouvrir mon passeport (détails complets)','Open my passport (full details)']
+};
+var ST={received:['تم الاستلام','Reçu','Received'],diagnosing:['قيد الفحص','Diagnostic en cours','Diagnosing'],repairing:['قيد الإصلاح','En réparation','Repairing'],ready:['جاهز للاستلام','Prêt à récupérer','Ready for pickup'],delivered:['تم التسليم','Livré','Delivered']};
+function t(k){return T[k][lg()]}
+function esc(x){return String(x==null?'':x).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function fm(s,a){return s.replace('%s',a)}
+function nz(x){return String(x||'').toUpperCase().replace(/[\s-]+/g,'')}
+function mny(n){return String(Math.round(n||0)).replace(/\B(?=(\d{3})+(?!\d))/g,'\u202f')+' DA'}
+function fd(d){var m=/^(\d{4})-(\d{2})-(\d{2})/.exec(d||'');return m?m[3]+'/'+m[2]+'/'+m[1]:esc(d||'')}
+var ROT=[-12,8,-6,14,-10,5];
+function slot(i,on,d){
+ if(on)return'<div class="lyw"><span class="lys on" style="--r:'+ROT[i%6]+'deg;--d:'+(i*.14).toFixed(2)+'s"><svg viewBox="0 0 80 80" aria-hidden="true"><defs><path id="lyp'+i+'" d="M40 40m-27 0a27 27 0 1 1 54 0a27 27 0 1 1-54 0"/></defs><circle cx="40" cy="40" r="37" fill="none" stroke="currentColor" stroke-width="2.6"/><circle cx="40" cy="40" r="31.5" fill="none" stroke="currentColor" stroke-width="1"/><text font-size="9" font-weight="900" fill="currentColor"><textPath href="#lyp'+i+'" textLength="163" lengthAdjust="spacing">MS SCOOTER · CHLEF ·</textPath></text><path d="M44 23L31 43h8l-3 15 14-21h-8z" fill="currentColor"/></svg></span><small class="lyd">'+fd(d)+'</small></div>';
+ if(i===N-1)return'<div class="lyw"><span class="lys gift"><svg aria-hidden="true"><use href="#i-gift"/></svg></span><small class="lyd">−50%</small></div>';
+ return'<div class="lyw"><span class="lys"><b>'+(i+1)+'</b></span><small class="lyd"></small></div>';
+}
+function ui(){
+ [['ly-ey','ey'],['ly-h','h'],['ly-p','p'],['ly-l','l'],['ly-go','go'],['ly-hw','hw']].forEach(function(a){var e=$(a[0]);if(e)e.textContent=t(a[1])});var sn=$('ly-sn');if(sn)sn.placeholder=t('ph');
+}
+function render(){
+ var o=$('ly-out');if(!o)return;if(!cur){o.innerHTML='';return}
+ var D=window.MS_DATA||[],R=window.MS_REP||[],x=null,r=null,i;
+ for(i=0;i<D.length;i++)if(nz(D[i].s)===cur){x=D[i];break}
+ if(!x){o.innerHTML='<div class="card em" role="alert"><b>'+t('nf')+'</b><p>'+t('nfp')+'</p></div>';return}
+ for(i=0;i<R.length;i++)if(nz(R[i].s)===cur){r=R[i];break}
+ var ly=(r&&r.ly)||{n:0,d:[],u:0},rp=(r&&r.rp)||[],n=Math.min(N,ly.n||0),full=n>=N,slots='';
+ for(i=0;i<N;i++)slots+=slot(i,i<n,(ly.d||[])[i]);
+ var model=((x.b||'')+' '+(x.m||'')).trim();
+ var card='<article class="card ly-card'+(full?' full':'')+'"><div class="ly-top"><img src="logo.webp" alt="MS Scooter" width="82" height="38"><div><small>'+t('ct')+'</small><b>'+esc(model)+'</b><div class="ly-sn" dir="ltr">'+esc(x.s)+'</div></div><span class="bdg'+(full?' r':'')+'">'+fm(t('cnt'),n)+'</span></div>'
+  +'<div class="ly-grid" role="img" aria-label="'+esc(fm(t('cnt'),n))+'">'+slots+'</div>'
+  +'<div class="ly-bar"><i style="width:'+Math.round(n/N*100)+'%"></i></div><p class="ly-cap">'+(full?t('fulp'):fm(t('left'),N-n))+'</p>'+(ly.u?'<p class="ly-u">'+fm(t('used'),ly.u)+'</p>':'')+'</article>';
+ var rw=full?'<div class="ly-rw"><span class="ibx"><svg aria-hidden="true"><use href="#i-gift"/></svg></span><div><b>'+t('fulp2')+'</b></div><button type="button" class="btn" id="ly-use"><svg aria-hidden="true"><use href="#i-check"/></svg><span>'+t('use')+'</span></button></div>':'';
+ var items=rp.map(function(j){var s=ST[j.s]||ST.received,dn=j.s==='delivered';return'<li><i class="d'+(dn?' ok':'')+'"></i><div><div class="ly-r1"><b>'+fd(j.d)+'</b><span class="bdg'+(dn?'':' r')+'">'+esc(s[lg()])+'</span></div><p>'+esc(j.t||t('rep'))+'</p>'+(j.k?'<div class="ly-bl"><div class="ly-bh"><b>'+t(j.k==='facture'?'fc':'dv')+(j.no?' N° '+esc(j.no):'')+'</b>'+((j.k==='facture'?j.pd:j.ok)?'<span class="bdg">'+t(j.k==='facture'?'pd':'ac')+'</span>':'')+'</div>'+(j.i||[]).map(function(i){return'<div class="ly-it"><span>'+esc(i.d)+(i.q>1?' ×'+esc(i.q):'')+'</span><b>'+(i.g?t('gar'):mny(i.p*i.q))+'</b></div>'}).join('')+'<div class="ly-tt"><span>'+t('tot')+'</span><b>'+mny(j.tt)+'</b></div></div>':'')+'</div></li>'}).join('');
+ var rc='<div class="card ly-rc"><h3><svg aria-hidden="true"><use href="#i-wrench"/></svg>'+t('rt')+'</h3>'+(items?'<ol class="ly-tl">'+items+'</ol>':'<p class="ly-no">'+t('rn')+'</p>')+'<a class="btn out blk" href="passport.html?s='+encodeURIComponent(x.s)+'">'+t('pp')+'</a></div>';
+ o.innerHTML='<div class="ly-g"><div>'+card+rw+'</div>'+rc+'</div>';
+ var b=$('ly-use');
+ if(b)b.onclick=function(){if(window.MSVIP&&MSVIP.set){MSVIP.set(x.s);b.disabled=true;b.querySelector('span').textContent=t('on');var p=$('parts');if(p&&!p.classList.contains('hide'))setTimeout(function(){p.scrollIntoView({behavior:'smooth'})},450)}};
+}
+var f=$('ly-f');
+if(f)f.onsubmit=function(e){e.preventDefault();var v=$('ly-sn').value.trim();cur=nz(v);render()};
+ui();
+try{localStorage.removeItem('ms-loy')}catch(z){}
+new MutationObserver(function(){ui();render()}).observe(H,{attributes:true,attributeFilter:['lang']});
+})();
 </script>
 </body>
 </html>
