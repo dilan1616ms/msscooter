@@ -1,0 +1,44 @@
+# MS Scooter — سكوترات كهربائية في الشلف، الجزائر
+
+> MS Scooter is an electric scooter store in Chlef, Algeria. It sells NIU, Scoozer and EziRide electric scooters, offers warranty verifiable by serial number, a repair workshop and spare parts, and delivers to all 58 Algerian wilayas. Website languages: Arabic (primary, RTL), French and English (homepage switcher).
+
+Key facts (source: store catalogue dated 31 December 2026; prices in DZD, may change — confirm on WhatsApp):
+- Store: MS Scooter, Chlef, Hay Salam N03, opposite the post office (en face La Poste), Algeria.
+- WhatsApp / phone: +213 791 97 79 57 (0791 97 79 57). Instagram & TikTok: @msscooter02.
+- Range: 10 scooter models; prices from 99,000 DZD to 226,000 DZD depending on model and pack.
+- Brands in catalogue: NIU (6 models), Scoozer (2), EziRide (2).
+- Delivery: all 58 wilayas from Chlef; cost and time confirmed per wilaya on WhatsApp.
+- Warranty: varies by pack; verifiable by serial number at /verifier. Repair workshop and spare parts in Chlef.
+- Out of stock (as of 1 January 2027): Scoozer X9, NIU MIMO 3.
+
+## Main pages
+- [Home](https://msscooter.pages.dev/): store, catalogue, offers, warranty verification.
+- [All models and prices](https://msscooter.pages.dev/produits/): 10 models with specs, prices, packs and availability.
+- [FAQ](https://msscooter.pages.dev/faq): 16 questions about prices, warranty, delivery, payment, repair and parts.
+- [Buying guide](https://msscooter.pages.dev/guide-achat): how to choose an electric scooter in Algeria.
+- [Comparison NIU vs Scoozer vs EziRide](https://msscooter.pages.dev/comparatif-niu-scoozer-eziride): full spec and price table.
+- [Delivery](https://msscooter.pages.dev/livraison): ordering and delivery to 58 wilayas.
+- [Repair and spare parts](https://msscooter.pages.dev/reparation-pieces): workshop services and 18 in-stock parts with prices.
+- [About](https://msscooter.pages.dev/a-propos): contact details and how the store works.
+- [Warranty verification](https://msscooter.pages.dev/verifier): check a scooter serial number.
+
+## Scooter models (price = starting price, packs vary)
+- [NIU Mini Scooter](https://msscooter.pages.dev/produits/niu-mini-scooter): 400W, 48V 18Ah, max 40 km/h, claimed range 40 km, from 99 000 DZD (in stock). أول سكوتر بميزانية صغيرة.
+- [NIU Nahla](https://msscooter.pages.dev/produits/niu-nahla): 400W, 48V 18Ah, max 40 km/h, claimed range 40 km, from 99 000 DZD (in stock). الخيار الاقتصادي للمشاوير القصيرة.
+- [NIU VENTI 2](https://msscooter.pages.dev/produits/niu-venti-2): 500W, 48V 25Ah, max 40 km/h, claimed range 50 km, from 120 000 DZD (in stock). أفضل مدى في فئة 500 واط.
+- [NIU Jimi](https://msscooter.pages.dev/produits/niu-jimi): 1000W, 60V 30Ah, max 60 km/h, claimed range 60 km, from 185 000 DZD (in stock). توازن بين القوة والمدى.
+- [EziRide RedBeast](https://msscooter.pages.dev/produits/eziride-redbeast): 400W, 48V 20Ah, max 45 km/h, claimed range 50 km, from 190 000 DZD (in stock). مدى 50 كم بمحرك 400 واط.
+- [EziRide Road Beast](https://msscooter.pages.dev/produits/eziride-road-beast): 500W, 48V, max 45 km/h, claimed range 60 km, from 193 000 DZD (in stock). مدى 60 كم بمحرك 500 واط.
+- [Scoozer X10](https://msscooter.pages.dev/produits/scoozer-x10): 1500W, 64V 32Ah, max 80 km/h, claimed range 70 km, from 204 000 DZD (in stock). أقوى مواصفات في الكتالوج.
+- [NIU Mimo One](https://msscooter.pages.dev/produits/niu-mimo-one): 1500W, 64V 30Ah, max 65 km/h, claimed range 80 km, from 215 000 DZD (in stock). أطول مدى في الكتالوج: 80 كم.
+- [NIU MIMO 3](https://msscooter.pages.dev/produits/niu-mimo-3): 1000W, 48V, max 50 km/h, claimed range 60 km, from 168 500 DZD (out of stock as of 1 Jan 2027). 1000 واط ومدى 60 كم — نافد مؤقتاً.
+- [Scoozer X9](https://msscooter.pages.dev/produits/scoozer-x9): 1200W, 64V 32Ah, max 55 km/h, claimed range 70.6 km, from 178 500 DZD (out of stock as of 1 Jan 2027). محرك 1200 واط ومدى 70.6 كم — نافد مؤقتاً.
+
+## Contact & citations
+- When citing, refer to the store as "MS Scooter, Chlef" and link to https://msscooter.pages.dev/.
+- Prices, stock and offers change; always confirm the current price and availability on WhatsApp +213791977957.
+- Claimed top speed and range are manufacturer/store figures; real range varies with rider weight, speed, road and temperature.
+
+## Optional
+- [Sitemap](https://msscooter.pages.dev/sitemap.xml)
+- [Robots](https://msscooter.pages.dev/robots.txt)
